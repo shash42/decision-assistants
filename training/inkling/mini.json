@@ -1,0 +1,39 @@
+{
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "seed": 42,
+  "invalid_penalty": 0.25,
+  "writing_flag_weight": 0.02,
+  "temperature": 1,
+  "max_tokens": 8192,
+  "max_tokens_by_domain": {
+    "science": 16384
+  },
+  "context_tokens": 24576,
+  "lora_rank": 64,
+  "sampling_steps_ahead": 1,
+  "effort": 0.8,
+  "learning_rate": 0.00015319148936170215,
+  "warmup_steps": 10,
+  "warmup_start_factor": 0.1,
+  "grad_clip_norm": 0,
+  "groups_per_batch": 32,
+  "group_size": 16,
+  "max_steps": 600,
+  "eval_every": 20,
+  "save_every": 0,
+  "rolling_save_every": 10,
+  "wandb_project": "decision-assistants",
+  "compute_post_kl": false,
+  "ttl_seconds": 3600,
+  "rolling_ttl_seconds": 259200,
+  "evaluator": "direct_mapping",
+  "prediction_format": "calibrated",
+  "spread_unassigned": false,
+  "openrouter_grader": {
+    "model": "anthropic/claude-haiku-5.5",
+    "provider": "anthropic",
+    "effort": "high",
+    "max_tokens": 16384,
+    "concurrency": 128
+  }
+}

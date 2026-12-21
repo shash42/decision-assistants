@@ -1,0 +1,290 @@
+{
+  "sample_id": "PMC13538450:0",
+  "background": "From August 2007 to August 2018, the Collaboratory for the Study of Earthquake Predictability (CSEP) ran 21 time-varying seismicity models fully prospectively and automatically. Each model issued a next-day (24-h, issued at midnight UTC) forecast of Mw ≥ 3.95 earthquakes for the CSEP-California test region. Forecasts are given on a 0.1° × 0.1° grid (7682 cells) with 0.1-unit magnitude bins, and each bin holds an expected number of earthquakes. Models were added and discontinued at different times, so each was evaluated over its own operational period. Model parameters, including productivity and spatial smoothing parameters, were not updated during the evaluation; only the input catalog of past earthquakes changed. Over the 11 years, the ANSS ComCat catalog recorded 597 Mw ≥ 3.95 earthquakes at depths ≤ 30 km in the region. These include the 2010 Mw 6.5 Ferndale, 2010 Mw 7.2 El Mayor–Cucapah, 2014 Mw 6.8 Mendocino and 2014 Mw 6.0 South Napa sequences, and the 2012 Brawley swarm.\n\nThe models include several types:\n- Versions of ETAS (Epidemic-Type Aftershock Sequence) and STEP (Short-Term Earthquake Probability). Both combine Omori–Utsu temporal decay and Gutenberg–Richter magnitude statistics to model background plus triggered seismicity.\n- Alternative models such as PPE and EEPAS.\n- Nonparametric kernel models.\n- Ensembles.\n\nTwo ETAS variants, ETAS-SMOOTHING-V0 and ETAS-SMOOTHING-V1, are identical except for their spatial smoothing parameters. V1 uses a smaller (finer) kernel bandwidth than V0. ONEDAY-BAYESIAN and ONEDAY-SEQ-BAYESIAN are ensembles that combine individual next-day models, including ETAS-SMOOTHING-V1, using Bayesian weights derived from each component's individual past skill.\n\nNumber tests. The CSEP Poisson number test checks whether the observed cumulative count over a model's operational period falls within the two-sided 95% interval of a Poisson distribution whose mean is the model's summed expected count. We also run a Negative Binomial (NBD) number test. It uses the same mean, but its variance is estimated from the historical ANSS catalog over comparable time windows, which gives wider intervals that allow for clustering.\n\nComparative tests. Each time-varying model is compared with a time-invariant smoothed-seismicity benchmark, HKJ-ADAPTIVE-M2, using the cumulative binary information gain per activated spatial cell (IGPA). The daily binary (Bernoulli: 0 vs ≥1 events per cell) joint log-likelihood of the benchmark is subtracted from that of the competing model. These differences are summed over days and divided by the number of activated cells. Higher IGPA means a more informative model. Significance is assessed with one-sided paired t-tests on the daily log-likelihood differences. Because model availability was staggered, comparisons are made within six non-overlapping periods. Two of these are July–October 2012, which covers the Brawley swarm, and January 2013–July 2016, which covers the Mendocino and South Napa events and contains about 131 earthquakes in 81 activated cells.",
+  "question": "We apply the CSEP Poisson number test to each of the 21 next-day Mw ≥ 3.95 models over its full operational period. The test asks whether the observed cumulative earthquake count falls within the 95% Poisson interval centered on the model's total expected count. Roughly how many of the 21 models would you expect to be judged statistically consistent with the observed cumulative count?",
+  "mcqs": [
+    {
+      "question": "How many of the 21 next-day models will be judged consistent with the observed cumulative count by the CSEP Poisson number test over their operational periods?",
+      "options": [
+        "3 to 6 models",
+        "17 to 21 models",
+        "0 to 2 models",
+        "12 to 16 models",
+        "7 to 11 models"
+      ],
+      "correct_option_text": "0 to 2 models"
+    },
+    {
+      "question": "How do the Poisson number-test verdicts of ETAS-SMOOTHING-V0 and ETAS-SMOOTHING-V1 compare?",
+      "options": [
+        "V1 passes and V0 fails",
+        "Both pass the Poisson number test",
+        "Both fail the Poisson number test",
+        "V0 passes and V1 fails"
+      ],
+      "correct_option_text": "Both fail the Poisson number test"
+    },
+    {
+      "question": "What is the Poisson number-test outcome for the two Bayesian ensemble models (ONEDAY-BAYESIAN and ONEDAY-SEQ-BAYESIAN)?",
+      "options": [
+        "Only ONEDAY-SEQ-BAYESIAN passes",
+        "Only ONEDAY-BAYESIAN passes",
+        "Both ensembles pass",
+        "Both ensembles fail"
+      ],
+      "correct_option_text": "Both ensembles fail"
+    },
+    {
+      "question": "Among the ETAS and STEP model versions, what pattern emerges in the Poisson number-test results?",
+      "options": [
+        "Most ETAS/STEP versions fail",
+        "Most ETAS/STEP versions pass",
+        "About half pass and half fail",
+        "All ETAS/STEP versions fail"
+      ],
+      "correct_option_text": "Most ETAS/STEP versions fail"
+    }
+  ],
+  "outputs": {
+    "Initial": {
+      "text": "**About 20 of the 21 models.**\n\nA correctly calibrated two-sided 95% Poisson test should reject roughly 5% of models:\n\n\\[\n21 \\times 0.95 = 19.95.\n\\]\n\nThus I would expect approximately **20 models to pass and one to fail**, with clustering and shared catalog uncertainty allowing a plausible range of **19–21**.",
+      "probabilities": [
+        [
+          0.0,
+          0.997,
+          0.0,
+          0.003,
+          0.0
+        ],
+        [
+          0.0475,
+          0.9025,
+          0.0025,
+          0.0475
+        ],
+        [
+          0.0475,
+          0.0475,
+          0.9025,
+          0.0025
+        ],
+        [
+          0.001,
+          0.996,
+          0.003,
+          0.0
+        ]
+      ]
+    },
+    "Reference SFT": {
+      "text": "Under the strict Poisson number test, only about **13 of the 21 models** (roughly two‑thirds) are judged consistent with the observed cumulative count. The overprediction gap is traced to the models' rank‑1 dependence — the aggregate number they predict first and foremost before allowing for the observed elastic–rebound clustering in the catalog they master. Using a Negative Binomial number test instead (accommodating clustering with wider intervals) puts more than half of the models in agreement.",
+      "probabilities": [
+        [
+          0.0,
+          0.002,
+          0.0,
+          0.99,
+          0.008
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      ]
+    },
+    "Haiku SFT": {
+      "text": "Roughly **19 to 20 of the 21** models would be expected to pass.\n\nAt a two-sided 95% level, the Poisson test rejects about 5% of the time by chance alone. With 21 models, that is about one rejection. Since the models are all reasonable next-day forecasts, I expect at most a few mismatches, and the most likely rejection is the model whose scaling is furthest off, not one caught by random noise. Some models may be borderline over or under. The exact count depends on cumulative errors that sum up over years, so it may be somewhat below 20.",
+      "probabilities": [
+        [
+          0.0,
+          0.985,
+          0.0,
+          0.014,
+          0.001
+        ],
+        [
+          0.075,
+          0.84,
+          0.01,
+          0.075
+        ],
+        [
+          0.075,
+          0.075,
+          0.84,
+          0.01
+        ],
+        [
+          0.003,
+          0.985,
+          0.011,
+          0.001
+        ]
+      ]
+    },
+    "Qwen self-distill": {
+      "text": "**My central estimate is about 16 of the 21 models**, with a plausible range of roughly **12–19**.\n\nIf the models’ cumulative rates were reliably calibrated, the Poisson test would pass close to the nominal expectation—about 20 of 21. However, fixed model parameters over multi-year operational periods and clustered sequences such as Brawley and El Mayor–Cucapah should produce some systematic under- or overprediction, likely causing several rejections. Thus I would expect most models, but not nearly all, to pass.\n\nThe Negative Binomial version would probably move one or two marginal models into agreement, but the broader Poisson test should still leave a majority—perhaps three to seven models—outside its nominal intervals. This is not an exact count: the actual result depends on each model’s summed expected rate.",
+      "probabilities": [
+        [
+          0.001,
+          0.33,
+          0.001,
+          0.65,
+          0.018
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      ]
+    },
+    "Our RL": {
+      "text": "## Reasoning\n\n**Setup:** ~11 years of prospective testing, ~600 observed M ≥ 3.95 events, 21 models, each tested over its own period with a *cumulative* Poisson number test.\n\n**Key consideration — how tight is a cumulative Poisson test?** With expected counts on the order of hundreds of events per model, the 95% Poisson interval is only about ±2σ ≈ ±8% of the total. That is an extremely demanding constraint on the *long-term productivity* parameter, which (as noted) was never updated during the run.\n\n**What we know from CSEP experience:** Time-varying ETAS-type models in California have historically had a persistent tendency to over-predict the M ≥ 3.95 rate (aftershock/triggering terms compounding over a decade without parameter recalibration). A 20–50% over-prediction is comfortably outside a Poisson interval but well inside a negative-binomial interval that allows for clustering.\n\n**The framing of the background supports this:** the fact that the authors *added* an NBD number test precisely because the Poisson intervals were unrealistically narrow (\"to allow for clustering\") strongly implies the strict Poisson test excluded most models. The interesting headline result is then a large majority failing Poisson while most pass NBD.\n\n**Counter-consideration:** Some models (well-tuned ETAS smoothing variants, Bayesian ensembles) could have been roughly rate-unbiased, and a handful of models had short operational windows where random fluctuation alone could produce consistency.\n\n## Prediction\n\nRoughly **4 of the 21 models** (on the order of a quarter to a third; my 80% range is about **2–7**).\n\nThat is, most models would fail the strict Poisson number test — over/under-predicting totals — while the majority would be expected to pass the wider NBD number test, with the ETAS-SMOOTHING-V1-type and Bayesian ensemble models among the survivors.",
+      "probabilities": [
+        [
+          0.71,
+          0.001,
+          0.154,
+          0.005,
+          0.13
+        ],
+        [
+          0.57,
+          0.21,
+          0.19,
+          0.03
+        ],
+        [
+          0.07,
+          0.07,
+          0.69,
+          0.17
+        ],
+        [
+          0.92,
+          0.005,
+          0.03,
+          0.045
+        ]
+      ]
+    },
+    "Reference answer": {
+      "text": "Very few passed. Only 2 of the 21 models (ETAS-PPE-M2.95 and STEPJAVA) were consistent with the observed counts under the Poisson number test. All other models failed, including both ETAS-SMOOTHING-V0 and ETAS-SMOOTHING-V1 and both Bayesian ensembles (ONEDAY-BAYESIAN and ONEDAY-SEQ-BAYESIAN). Most ETAS and STEP versions therefore failed the Poisson test.",
+      "probabilities": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "Haiku target": {
+      "text": "**Roughly 10 to 12 of the 21 models, i.e. about half.**\n\nThe Poisson test assumes independent events, but the observed catalog is strongly clustered: aftershock sequences such as El Mayor–Cucapah, Ferndale, Mendocino and South Napa, plus the Brawley swarm. The true variance of the cumulative count is therefore well above the Poisson variance (the mean). That makes the 95% Poisson interval too narrow, so even a model with an unbiased mean would fall outside it a substantial fraction of the time. Models that underpredicted during the big sequences would be rejected more often still. The NBD test, with its wider clustering-aware intervals, would likely accept a larger share of the models.\n\nThis is a rough estimate from reasoning about the statistics, not a recalled result, so the exact count could plausibly range from about 6 to 15.",
+      "probabilities": [
+        [
+          0.045,
+          0.01,
+          0.001,
+          0.394,
+          0.55
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      ]
+    },
+    "Qwen rewrite target": {
+      "text": "**Revised prediction: probably only a handful — my best guess is about 2–4 of the 21 (a plausible range of roughly 1–6).**\n\nMy first instinct was the textbook calibration argument: if the models were well calibrated and the intervals were trustworthy and independent, ~95% should pass, i.e. ~20. I now think that reasoning is wrong here for three reasons.\n\nFirst, the Poisson assumption is the weak link. Over full operational periods of many years — windows containing the Ferndale, El Mayor–Cucapah, Brawley, Mendocino and South Napa sequences — counts are over-dispersed relative to Poisson. The very fact that a Negative Binomial version of the test is run with empirically wider intervals suggests the Poisson intervals are the tighter, more punitive ones, and that over-dispersion alone will push a fair number of otherwise reasonable models outside their 95% bounds.\n\nSecond, most of these models share the same ingredients (Omori–Utsu decay plus Gutenberg–Richter magnitudes plus a common background rate) and none had their productivity updated. So any rate bias tends to be shared, which means failures come in clusters rather than being spread thin across 21 independent trials. Variants that differ only in smoothing bandwidth, and the Bayesian ensembles built partly from those variants, would likely fail for the same underlying rate reason rather than being rescued by averaging.\n\nThird, threshold mismatch (expected Mw ≥ 3.95 versus catalogued events near the completeness limit) biases expected counts in the same direction for most models.\n\nThe ~19–21-pass outcome isn't impossible — if biases happen to cancel against the extra aftershock productivity, results could look benign — but I'd put it well below 20%, more like 10–15%. The most likely picture is that a small minority of structurally distinct models survive while most ETAS/STEP variants and the ensembles are flagged as inconsistent.",
+      "probabilities": [
+        [
+          0.61,
+          0.14,
+          0.22,
+          0.01,
+          0.02
+        ],
+        [
+          0.02,
+          0.14,
+          0.82,
+          0.02
+        ],
+        [
+          0.02,
+          0.02,
+          0.13,
+          0.83
+        ],
+        [
+          0.66,
+          0.13,
+          0.03,
+          0.18
+        ]
+      ]
+    }
+  }
+}

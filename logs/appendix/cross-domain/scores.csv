@@ -1,0 +1,21 @@
+train_domain,eval_domain,brier_skill,scored_cases,planned_cases
+base,news,0.157717,631,650
+base,reddit,0.194544,647,650
+base,science,0.316846,607,650
+base,overall,0.223036,,
+news,news,0.336561,649,650
+news,reddit,0.228839,650,650
+news,science,0.282782,639,650
+news,overall,0.282727,,
+reddit,news,0.325739,628,650
+reddit,reddit,0.292708,649,650
+reddit,science,0.328263,602,650
+reddit,overall,0.315570,,
+science,news,0.179585,649,650
+science,reddit,0.202865,650,650
+science,science,0.396526,644,650
+science,overall,0.259659,,
+mixed (full training),news,0.367808,646,650
+mixed (full training),reddit,0.336608,650,650
+mixed (full training),science,0.416650,642,650
+mixed (full training),overall,0.373689,,

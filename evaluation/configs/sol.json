@@ -1,0 +1,18 @@
+{
+  "evaluator": "direct_mapping",
+  "prediction_format": "calibrated",
+  "spread_unassigned": true,
+  "rescale_reader_probabilities": true,
+  "forecast_attempts": 1,
+  "predictor": {
+    "model": "openai/gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "max_tokens": 32000
+  },
+  "reader": {
+    "backend": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  }
+}

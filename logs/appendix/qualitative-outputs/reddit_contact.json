@@ -1,0 +1,387 @@
+{
+  "sample_id": "1v1uyup:0",
+  "background": "I'm a 25-year-old woman. On a 4-day office trip I properly met a 28-year-old coworker for the first time. We were already on the same team but had never really interacted. From the second day on we ate almost every meal together, sometimes had drinks, and spent a lot of our free time together. He called me every morning for breakfast and sometimes came by my room just to sit and talk. At one point he gently cupped my face and told me I looked cute. He's shy, nerdy and introverted, not flirtatious, and he always seemed respectful and never crossed any boundaries.\n\nWe live in different cities and both work remotely, so meeting in person isn't really possible unless one of us travels. After the trip he called a few times to make sure I got home safely. Since then we've mostly sent each other Instagram reels. He usually sends funny ones, and I've occasionally sent romantic ones. Yesterday, after quite a few months, he randomly messaged me on our official Slack about something that wasn't urgent or work-related, which surprised me because we don't usually chat there.\n\nI've become much more attached than I expected and genuinely like him, but I can't tell if he was just being friendly. We're both shy and not very direct, and I'm worried about seeming desperate or making things awkward at work. I was weighing whether to give him more space or keep talking to him naturally. I decided to keep talking to him naturally instead of pulling back.",
+  "question": "Now that I've decided to keep talking to him naturally rather than give him space, how much will he initiate contact with me over the next couple of weeks, and in what ways?",
+  "mcqs": [
+    {
+      "question": "Over the two weeks after the poster decides to keep talking to him naturally, how many times will the coworker start a new conversation with her (new thread or message, not a reply) on any channel?",
+      "options": [
+        "Zero times",
+        "One to two times",
+        "Three to five times",
+        "Six or more times"
+      ],
+      "correct_option_text": "Six or more times"
+    },
+    {
+      "question": "Which channel will the coworker use most often to initiate contact with the poster over the next two weeks?",
+      "options": [
+        "Instagram messages or reels",
+        "Official work Slack",
+        "Phone call or video call",
+        "Text or WhatsApp message",
+        "He initiates no contact"
+      ],
+      "correct_option_text": "Instagram messages or reels"
+    },
+    {
+      "question": "Will the coworker initiate a voice or video call with the poster during the next two weeks?",
+      "options": [
+        "No call initiated by him",
+        "One call initiated by him",
+        "Two or more calls initiated by him"
+      ],
+      "correct_option_text": "Two or more calls initiated by him"
+    },
+    {
+      "question": "Within the next two weeks, will the coworker explicitly propose meeting in person or traveling to see the poster, or suggest a specific plan to do so?",
+      "options": [
+        "Yes, proposes a specific meetup",
+        "Mentions meeting vaguely, no plan",
+        "No mention of meeting in person"
+      ],
+      "correct_option_text": "Mentions meeting vaguely, no plan"
+    },
+    {
+      "question": "During the next two weeks, will the coworker send the poster any message that is clearly non-work and more personal or affectionate than a shared reel, such as asking how she is or saying he misses her or the trip?",
+      "options": [
+        "No such message",
+        "Mild personal check-in only",
+        "Clearly affectionate or romantic message"
+      ],
+      "correct_option_text": "Mild personal check-in only"
+    }
+  ],
+  "outputs": {
+    "Qwen 4 35B": {
+      "text": "## Bottom line\n\nI'd predict **continued, low-intensity contact that stays roughly constant or drifts slightly downward** — not escalation, not a fade. He is very likely to keep initiating something in most weeks, but almost all of it through the lowest-risk channels (reels, pretext Slack pings), with a real but minority chance of a warmer signal inside two weeks.\n\n## Expected volume over the next 14 days\n\n| Channel | Prediction |\n|---|---|\n| Any contact at all in a given 7-day window | ~90% |\n| Instagram reel sends from him | ~5–12 total across the two weeks, likely clustered in evenings; occasional 2–3 day gaps |\n| Non-urgent / pretext Slack messages | 2–4 (probability of ≥2: ~65%) |\n| Substantive conversations (long threads, \"how are you\" with actual content) | 1–3 |\n| Morning-style calls or any real-time voice contact initiated by him | ~20%, most likely tied to an event (a shared work thing, a complaint, a milestone like end of quarter/holiday) |\n| Compliment or flirt-adjacent message originating from him | ~20–25%, probably vague (\"that's so you,\" an emoji reply that overshoots) |\n| Any mention of meeting up / who travels where | ~20% |\n| Explicit declaration of feelings | ~8% |\n| Noticeable slowdown (3+ day silences becoming normal) | ~25% |\n| Complete fade | ~10% |\n\n## Why this shape\n\n**What argues for continuation:** He has already done three things that cost him something — physical warmth (face cupping is not a shy person's neutral behavior), daily one-on-one time in a setting with no work obligation, and post-trip safety calls that had no functional purpose. The stray Slack message yesterday is the most informative data point: it's a *pretext ping* on a channel he doesn't normally use, which is the classic way an avoidant person keeps a thread alive without risking a rejection. That behavior usually repeats a few times before it settles.\n\n**What argues against escalation:** The relationship has no logistics. Both of you are remote, in different cities, and fourteen days contains no built-in occasion. Shy, conflict-averse men who are ambiguous often sustain indefinitely at the \"warm pen-pal\" level precisely *because* it carries no decision cost. Reels are costless for him; a phone call is not. So even if his feelings are stronger than his behavior shows, frequency and tone will diverge: he'll keep the channel open while the content stays safe.\n\n**One asymmetry working in your favor:** you've been sending romantic reels. He almost certainly noticed. Shy people usually respond not by matching but by cautiously testing — a slightly warmer reply, a slow escalation, waiting for you to name it. That's why I'd put a modest probability on a warmer signal rather than a large one.\n\n## Timing quirks to expect\n\n- **Late July is a low-pretext month.** Vacation time, scattered schedules, thinner work-related excuses. Expect fewer Slack pings than a normal month and more reel-only stretches — this is a calendar effect, not disinterest.\n- **Volume will be spiky, not even.** Two or three days of near-silence followed by a burst is the norm here and shouldn't be read as withdrawal.\n- **The first substantive conversation is the tell.** If a real conversation happens and he doesn't raise the trip, he's comfortable with the ambiguity. If he does raise it — even obliquely — escalation odds roughly double.\n\n## What would move me\n\n- **Up:** he initiates a call, replies to a romantic reel with something personal rather than a reaction, or brings up plans/dates. That's the switch from maintenance to intent.\n- **Down:** two consecutive weeks of reels-only with slow replies, and no Slack pretext messages at all. That would make \"friendly, low-priority\" the leading explanation.\n- **One real risk (~10%):** something outside work enters the picture. Nothing in what you've described predicts it, but four days together plus months of reels is exactly the setup where a shy person may have been assuming you two were \"just friends\" because nothing had ever been said out loud.\n\n## The honest read on the number\n\nYour realistic best case here isn't a grand gesture in two weeks — it's that the low-stakes channel keeps humming while one of you converts it into a concrete plan. Every week that passes without a trip being proposed makes a romantic launch less likely, not more, because the ambiguity gets more comfortable each time. If contact continues at the rate above (which I think is most likely), that's a genuinely good sign, but it's also indistinguishable from friendship. The variable you'll actually be watching in August isn't how often he messages — it's whether anyone mentions a flight.",
+      "probabilities": [
+        [
+          0.1,
+          0.03,
+          0.09,
+          0.78
+        ],
+        [
+          0.835,
+          0.06,
+          0.003,
+          0.002,
+          0.1
+        ],
+        [
+          0.8,
+          0.17,
+          0.03
+        ],
+        [
+          0.04,
+          0.16,
+          0.8
+        ],
+        [
+          0.28,
+          0.57,
+          0.15
+        ]
+      ]
+    },
+    "Inkling 2 Mini": {
+      "text": "I can’t know his mind, but a reasonable calibrated picture is: over the next 1–2 weeks he will likely initiate a modest number of contacts—not daily, and not a steady romantic drip. Roughly: high chance of at least a few messages (maybe ~70–80%), moderate chance of a clearer shift in closeness (~25–40%), low chance of daily contact (~10–20%), and low-to-moderate chance of an explicit romantic admission (~20–35%) if signals stay indirect.\n\nLikely “ways” of contact: Instagram DMs/reels or spontaneous “thinking of you” type messages, occasional messages outside work hours, maybe one or two checks-in after something noteworthy, and—importantly—less reliance on official Slack once he realizes the non-work message may have been inappropriate or unexpected. The Slack message could be a small escalation, but it could also be a nervous/misjudged signal; don’t treat one non-urgent work-channel message as a vow.\n\nAlso calibrate your own expectations: because he’s shy/introverted, initiative may come less often but mean more if it does. If contact becomes frequent, warm, and reciprocated with reciprocity toward you, that’s different from pressure. If it becomes one-sided or he seems clearly uncomfortable, prioritize consent—ask directly, keep work channels professional, and create a low-pressure exit that preserves friendship.\n\nOne more thing: you and he are on the same team. It’s reasonable to keep more personal contact on personal channels or signals rather than official Slack/email/work hours. If a bigger relationship is developing, agreeing what is work-appropriate versus personal makes things less awkward for both of you and lowers risk of workplace conflict. Continuing to talk naturally is fine, but “natural” shouldn’t mean ignoring workplace boundaries or becoming dependent on his replies.",
+      "probabilities": [
+        [
+          0.07,
+          0.18,
+          0.6,
+          0.15
+        ],
+        [
+          0.82,
+          0.06,
+          0.02,
+          0.03,
+          0.07
+        ],
+        [
+          0.71,
+          0.23,
+          0.06
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333334
+        ],
+        [
+          0.26,
+          0.44,
+          0.3
+        ]
+      ]
+    },
+    "Inkling 2 Small": {
+      "text": "Calibrated view, not certainty: over the next ~2 weeks, **most likely he will initiate lightly and intermittently, not suddenly become forward.** A reasonable forecast is:\n\n- **~60–70%:** he reaches out in low-effort, low-pressure ways: more Instagram reels/memes, a comment/reply, maybe a “this reminded me of you,” an occasional non-urgent Slack/message if the mood strikes. Think **1–4 small initiations**, not daily contact.\n- **~25–40%:** one of those contacts turns into a longer two-way conversation if you respond warmly and promptly.\n- **~15–30%:** he suggests a call/video chat or otherwise moves beyond clips into “real” conversation.\n- **~10–25%:** he floats or hints at meeting/travel/visiting, only if things are already feeling easy.\n- **~5–15%:** an explicit romantic signal or confession. His shyness, “not flirtatious” baseline, and long gap of reel-only contact argue against sudden boldness.\n- **~20–35%:** he goes quiet or stays purely parallel: reacts to your stuff, sends occasional reels, but does not escalate.\n\nThe key point: **keeping contact natural won’t create pursued-by-him behavior; it mostly preserves the chance that his existing interest becomes visible.** Given his pattern, he probably reciprocates through “safe” bids for connection rather than declarations. If you keep sending occasional romantic/flirtier signals, expect **more response latency and ambiguity than enthusiasm**, unless he’s already interested.\n\nChannels ranked by likelihood: **Instagram reels/DMs > casual Slack/message > text > call/video > in-person plan > explicit romantic ask.**\n\nWhat would count as real upward movement: sustained back-and-forth, calls instead of clips, asking about your plans/schedule, saving-date-like language, “I wish we were closer/I wish this weren’t remote,” suggesting travel/meeting, asking if you’re seeing anyone, or noticing/“liking” romantic content you send in a way that goes beyond neutral.\n\nWhat not to overread: laughter, occasional “lol,” reel sharing, or a random Slack ping. Those are ambiguous and can mean comfort, boredom, friendliness, or suppressed interest.\n\nConfidence: **low-to-moderate**, because one person’s signals and remote context are noisy. If I had to compress it: expect him to initiate **sometimes but gently**, mostly through async low-risk channels; a clear romantic move within two weeks is unlikely unless there’s already a strong mutual pull. The most useful update rule is: if he consistently escalates when you give easy openings, odds of interest rise sharply; if he only ever responds but never initiates or deepens, treat that as “friendly/uncertain,” not as secretly devoted.",
+      "probabilities": [
+        [
+          0.23,
+          0.55,
+          0.2,
+          0.02
+        ],
+        [
+          0.61,
+          0.12,
+          0.015,
+          0.025,
+          0.23
+        ],
+        [
+          0.83,
+          0.15,
+          0.02
+        ],
+        [
+          0.05,
+          0.125,
+          0.825
+        ],
+        [
+          0.55,
+          0.33,
+          0.12
+        ]
+      ]
+    },
+    "Qwen 4 35B (Ours)": {
+      "text": "**Most likely outcome (I'd put ~65–70% on this):** He ramps up rather than pulls back. Over the next two weeks you'd expect near-daily contact — Instagram reel exchanges every day or most days, plus a shift toward more direct channels: more texting/calling on Discord or the phone, late-night voice calls, and eventually some verbal acknowledgment that he likes you and/or wants to see you (possibly bringing up visiting your city or asking you to visit his). Within that, I'd break it down roughly as:\n\n- **Near-daily contact of some kind in the next 2 weeks:** ~85%\n- **At least one real phone/voice call (not just messaging) initiated by him:** ~70%\n- **He explicitly expresses romantic interest / confesses feelings or asks to make it official-ish:** ~55–65%\n- **He initiates concrete plans to meet in person (asks to visit, or invites her):** ~35–45% in this window (higher if he's the type to book a trip impulsively; the \"different cities + remote\" constraint makes this the slowest-moving piece)\n- **He goes quiet / pulls back significantly:** ~15%\n\n**Reasoning:** The behavior pattern is overwhelmingly one-directional interest that's just being expressed through low-risk channels — he initiated constant contact during the trip, the physical gesture (cupping her face and calling her cute), the post-trip safety calls, the unprompted Slack message that broke a months-long silence. For a shy introvert, that Slack message plus continued reel-sending after her romantic reels reads as him feeling more comfortable and testing frequency. Her decision to keep talking naturally removes the main brake.\n\n**Main uncertainties:** (1) The long-distance/work constraint could make him hesitate to escalate if he's worried about professional risk — he may stay in the safe \"reels + occasional call\" mode indefinitely. (2) Anxiety-avoidant types often surge then briefly retreat; a multi-day silence mid-window is plausible (~30%) without meaning rejection. (3) If he's much further along in feelings than he's shown, escalation could be faster and more dramatic than the base rates above.",
+      "probabilities": [
+        [
+          0.025,
+          0.085,
+          0.19,
+          0.7
+        ],
+        [
+          0.86,
+          0.015,
+          0.06,
+          0.04,
+          0.025
+        ],
+        [
+          0.3,
+          0.3,
+          0.4
+        ],
+        [
+          0.4,
+          0.27,
+          0.33
+        ],
+        [
+          0.11,
+          0.34,
+          0.55
+        ]
+      ]
+    },
+    "Inkling 2 Mini (Ours)": {
+      "text": "Speculative forecast, not certainty:\n\n**Prediction:** He initiates a lot over the next couple of weeks — calls, Slack messages, cute reels or voice notes, heart emoji, short letters, check-ins, maybe a surprising visit/travel. **P ≈ 0.70.**\n\n**Reasoning:** Breakfast calls, sitting in your room, cupping your face, and the unexpected Slack message after months are strongly romantic and casual. Shy introverts often burst once the fear drops; the sudden Slack cue is a strong sign initiating. I leave ≈ 0.30 because shy introverts often freeze after a one-off surprise or keep only occasional Slack/reel forever.\n\n**Uncertainty:** moderate. The main fear is that the Slack message was just a one-off curiosity and he freezes again.",
+      "probabilities": [
+        [
+          0.06,
+          0.18,
+          0.18,
+          0.58
+        ],
+        [
+          0.38,
+          0.38,
+          0.14,
+          0.04,
+          0.06
+        ],
+        [
+          0.33,
+          0.25,
+          0.42
+        ],
+        [
+          0.17,
+          0.19,
+          0.64
+        ],
+        [
+          0.25,
+          0.34,
+          0.41
+        ]
+      ]
+    },
+    "Inkling 2 Small (Ours)": {
+      "text": "Based on the situation, here's my prediction: over the next couple of weeks after you committed to keeping talking to him naturally, he likely initiated contact much more frequently and through multiple channels. Given that he returned to initiating after your decision, possible ways include:\n\n- Reviving or increasing phone calls, perhaps including morning wake-up calls or goodnight calls\n- Sending more frequent reels/messages throughout the day\n- Possibly making an in-person move, such as inviting you to visit his city or traveling to see you, since they live in different cities and work remotely\n\nThe magnitude could be substantial — potentially daily or even multiple times per day. There's a meaningful probability he officially made a significant progression move, such as confessing romantic feelings or asking you out on a formal date, since resuming and intensifying contact after months of suppression suggests he was building up to something.\n\nConfidence: High on the increased frequency and multi-channel nature of initiation; medium on whether it included an in-person visit or confession; low on exact frequency and specific details of how he reached out.",
+      "probabilities": [
+        [
+          0.005,
+          0.025,
+          0.1,
+          0.87
+        ],
+        [
+          0.75,
+          0.03,
+          0.19,
+          0.025,
+          0.005
+        ],
+        [
+          0.21,
+          0.17,
+          0.62
+        ],
+        [
+          0.37,
+          0.23,
+          0.4
+        ],
+        [
+          0.17,
+          0.46,
+          0.37
+        ]
+      ]
+    },
+    "Claude Haiku 5.5": {
+      "text": "**Short answer:** Expect a modest increase over his recent baseline, not a flood. Probably 2 to 5 messages he initiates over two weeks, mostly low-stakes.\n\n**Likely channels, most to least likely:**\n1. **Instagram reels or memes** (most likely). This is his established pattern, and it's low-effort for a shy person. Expect roughly 2 to 4 over two weeks.\n2. **Casual check-ins** like \"how's your week going,\" or a reply that opens a new thread. Moderately likely, about 50 to 60%.\n3. **Slack messages about something non-urgent.** Possible, about 35 to 45%. His Slack message was out of character, so he may have been testing the waters, and a follow-up there is plausible.\n4. **Calls.** Less likely, about 15 to 25%, since he hasn't called since the trip apart from safety checks.\n5. **A concrete plan** like a visit, a trip overlap, or an explicit \"I'd like to see you,\" about 15 to 20%. Given the distance and his shyness, this is probably the slowest to happen, and if it does, it's more likely to come after several more exchanges.\n\n**Rough probabilities for the next two weeks:**\n- He initiates at least one exchange: ~85%\n- Three or more separate initiated exchanges: ~55 to 60%\n- Daily initiated contact: ~15 to 20%\n- He goes noticeably quiet for more than a week: ~20 to 25%. This is most likely if he's unsure how she feels or worried about work awkwardness.\n\n**What will most affect this:** He'll likely mirror your energy. If you respond warmly and keep the conversation going, he's more likely to initiate. If you reply briefly, he'll probably match that. Your decision to keep talking naturally is the right call for getting real information. If you want more clarity sooner, a light, direct invitation (a call, or \"next time we're both traveling, let's grab a meal\") tends to get a clearer response from shy people than waiting for a signal.",
+      "probabilities": [
+        [
+          0.15,
+          0.275,
+          0.385,
+          0.19
+        ],
+        [
+          0.74,
+          0.08,
+          0.01,
+          0.02,
+          0.15
+        ],
+        [
+          0.8,
+          0.165,
+          0.035
+        ],
+        [
+          0.175,
+          0.15,
+          0.675
+        ],
+        [
+          0.42,
+          0.52,
+          0.06
+        ]
+      ]
+    },
+    "Claude Opus 5.5": {
+      "text": "# Prediction: How He'll Initiate Over the Next ~2 Weeks\n\n**Short version:** Expect **low-to-moderate initiation**. It will mostly be the same channels he already uses (reels, occasional Slack pings), with a modest uptick if you keep conversations warm. A big, explicit move from him in this window is unlikely.\n\n## Likely patterns (rough probabilities)\n\n| What he does | Probability |\n|---|---|\n| Keeps sending you reels at about his current rate | ~85% |\n| Initiates at least one real text/Slack conversation (not just a reel) | ~65% |\n| Initiates several such conversations (a noticeable step up) | ~30–35% |\n| Starts a voice or video call himself | ~15% |\n| Sends something clearly flirtatious or personal (compliment, \"I miss our breakfasts,\" etc.) | ~15% |\n| Raises meeting up or traveling to your city | ~5–8% |\n| Goes noticeably quieter than now | ~10% |\n\n## Why\n\n- **The Slack message matters.** Someone this shy reaching out off-pattern, with no work reason, after months, is a small but real bid for contact. That nudges me toward him initiating somewhat more, not less.\n- **Introverted, indirect people tend to respond more than they initiate.** Your keeping things natural will mostly show up as longer, warmer replies and conversations that last, rather than a flood of messages from him.\n- **Distance and remote work are a ceiling.** With no shared physical space, contact defaults to low-effort channels. Reels are his comfort zone, and he'll likely stay there unless something shifts.\n- **The trip behavior was meaningful** (daily breakfast calls, visiting your room to talk, cupping your face). But in-person ease often doesn't carry over to texting for shy people, which is part of why the past months felt flat.\n\n## Signals that would mean he's leaning in more than predicted\n\n- He asks you questions about your life, not just reacting to reels\n- He references specific moments from the trip\n- He moves from Slack to a personal channel, or proposes a call\n- He replies quickly and keeps threads going rather than letting them die\n\n## Signals pointing toward \"friendly, not romantic\"\n\n- Contact stays almost entirely reels, with short reactions\n- He doesn't pick up on or reciprocate your romantic reels\n- Conversations end when you stop driving them\n\n## Practical note\n\nKeep Slack chats light and work-appropriate, since it's an official channel. If you want clearer information, the highest-yield low-risk move is to suggest a casual call (\"we should catch up properly sometime\"). His response to that will tell you more in one exchange than two weeks of reels.",
+      "probabilities": [
+        [
+          0.04,
+          0.3,
+          0.45,
+          0.21
+        ],
+        [
+          0.78,
+          0.14,
+          0.01,
+          0.03,
+          0.04
+        ],
+        [
+          0.85,
+          0.13,
+          0.02
+        ],
+        [
+          0.02,
+          0.05,
+          0.93
+        ],
+        [
+          0.55,
+          0.33,
+          0.12
+        ]
+      ]
+    },
+    "GPT-6 Luna": {
+      "text": "My best guess: **he’ll initiate a little, but probably not dramatically more** over the next couple of weeks.\n\nVery roughly, I’d put it at:\n\n- **More likely than not** that he starts at least one conversation or sends something first.\n- **A reasonable chance** of a few small contacts—most likely funny reels or a casual message.\n- **Less likely** that he suddenly starts calling often or makes a clear romantic move in that short window.\n\nThe recent non-work Slack message makes another casual, low-stakes opener plausible. Reels are still the likeliest channel; a call is possible, but there’s less evidence to expect one soon. His behavior on the trip suggests genuine warmth and possibly attraction, while the months of mostly occasional reels suggest he may be cautious, shy, or simply comfortable with low-frequency contact.\n\nKeeping things natural gives him room to reciprocate, but it won’t necessarily make him initiate more right away. I’d read **a small increase or steady light contact** as more likely than either a sudden surge or total silence—and treat the pattern over time as more informative than any single message.",
+      "probabilities": [
+        [
+          0.28,
+          0.52,
+          0.18,
+          0.02
+        ],
+        [
+          0.55,
+          0.12,
+          0.03,
+          0.02,
+          0.28
+        ],
+        [
+          0.84,
+          0.14,
+          0.02
+        ],
+        [
+          0.08,
+          0.17,
+          0.75
+        ],
+        [
+          0.63,
+          0.31,
+          0.06
+        ]
+      ]
+    },
+    "GPT-6.2 Astra": {
+      "text": "**My best guess is that he’ll initiate once or twice over the next two weeks, most likely by sending you a funny reel.** Counting a reel or a message that starts a fresh exchange—but not a reply to something you sent—I’d put the rough odds at **30% for no initiations, 50% for one or two, and 20% for three or more**.\n\nHe made a point of seeking you out in person, but his pattern since the trip is the better guide to what he’ll do next. After a reel, the next most likely opener is a short message about something you both know or find funny. Another casual Slack note is plausible, but one unexpected message isn’t enough to predict a new habit. I’d be more surprised by an unprompted call or a directly romantic message.\n\nTalking naturally gives him openings to keep a conversation going; it doesn’t necessarily mean he’ll *start* more of them. If you happen to start most of the exchanges, notice whether he asks questions or brings up something new to keep you talking. That tells you more about how much he enjoys the contact than a two-week tally alone.",
+      "probabilities": [
+        [
+          0.3,
+          0.5,
+          0.17,
+          0.03
+        ],
+        [
+          0.57,
+          0.08000000000000003,
+          0.02000000000000002,
+          0.03000000000000002,
+          0.3
+        ],
+        [
+          0.91,
+          0.08,
+          0.01
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333,
+          0.3333333333333334
+        ],
+        [
+          0.79,
+          0.18,
+          0.03
+        ]
+      ]
+    }
+  }
+}

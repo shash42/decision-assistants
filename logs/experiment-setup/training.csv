@@ -1,0 +1,4 @@
+policy,optimizer,loss,peak_lr,warmup_steps,questions_per_update,rollouts_per_question,temperature,news_tokens,reddit_tokens,science_tokens,reader,reader_effort,penalty_per_flag,updates
+Qwen4-35B-A3B,AdamW,IPO,0.00001,10,32,16,1,8192,8192,16384,Claude Haiku 5.5,high,0.01,600
+Inkling 2 Mini,AdamW,StableReinforce,0.000153,10,32,16,1,8192,8192,16384,Claude Haiku 5.5,high,0.02,600
+Inkling 2 Small,AdamW,StableReinforce,0.000121,10,32,16,1,8192,8192,16384,Claude Haiku 5.5,high,0.02,600

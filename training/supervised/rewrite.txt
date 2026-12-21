@@ -1,0 +1,18 @@
+
+Effect question:
+{effect_question}
+
+Decision date: {decision_date}
+
+Your original answer:
+{original}
+
+Reference answer:
+{reference}
+
+Revise your original answer while maintaining its calibrated style and level of abstraction, but aligning it to what makes the outcomes in the reference answer most probable. That said, keep your writing direct, natural, human-like, simple to understand, and epistemically humble, not overconfident.
+
+- Preserve uncertainty around other plausible outcomes, especially those you considered likely in your original answer. Instead of mentioning them as generic caveats added on later, directly state their relative likelihoods as alternatives in the reference answer.
+- Do not take over specific details from the reference that could not have been reasoned about apriori given the effect question. Yet, your prediction should indicate towards the outcomes of the reference answer being likely, with appropriate generalization such that it could be arrived at from reasoning about the effect question apriori.
+
+Write this as your concise calibrated prediction to the effect question as you would on {decision_date} without the hindsight information. Return only the revised answer, without mentioning the decision date, reference, original or the revision process.

@@ -1,0 +1,14 @@
+[
+  {
+    "evaluator": "base_model_perplexity",
+    "reward_clip": 0.25,
+    "base_model": {
+      "model": "Qwen/Qwen3.5-35B-A3B-Base",
+      "backend": "vllm",
+      "base_url": "http://127.0.0.1:8001/v1",
+      "max_model_len": 65536,
+      "concurrency": 32,
+      "request_timeout_seconds": 600
+    }
+  }
+]

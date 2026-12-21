@@ -1,0 +1,22 @@
+[
+  {
+    "evaluator": "direct_mapping",
+    "reader": {
+      "backend": "prime_qwen4",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "reasoning_effort": "high",
+      "max_model_len": 65536,
+      "max_tokens": 16384
+    },
+    "writer": {
+      "backend": "prime_qwen4",
+      "model": "Qwen/Qwen4-35B-A3B",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "reasoning_effort": "high",
+      "max_model_len": 65536,
+      "max_tokens": 16384
+    },
+    "writing_flag_weight": 0.03
+  }
+]

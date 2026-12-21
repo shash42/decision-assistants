@@ -1,0 +1,24 @@
+[
+  {
+    "evaluator": "direct_mapping",
+    "spread_unassigned": false,
+    "reader": {
+      "model": "anthropic/claude-haiku-5.5",
+      "reasoning_effort": "high",
+      "max_tokens": 16384,
+      "backend": "openrouter",
+      "providers": [
+        "anthropic"
+      ]
+    },
+    "writer": {
+      "model": "anthropic/claude-haiku-5.5",
+      "reasoning_effort": "high",
+      "max_tokens": 16384,
+      "backend": "openrouter",
+      "providers": [
+        "anthropic"
+      ]
+    }
+  }
+]

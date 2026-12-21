@@ -1,0 +1,24 @@
+{
+  "evaluator": "direct_mapping",
+  "prediction_format": "structured",
+  "predictor": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "shash42/decision-assistant-35b",
+    "reasoning_effort": "high",
+    "temperature": 1,
+    "top_p": 1,
+    "max_tokens": 8192,
+    "backend": "prime_qwen4",
+    "tokenizer": "Qwen/Qwen4-35B-A3B",
+    "max_tokens_by_domain": {
+      "science": 16384
+    }
+  },
+  "reader": {
+    "backend": "openai",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "high",
+    "max_tokens": 16384
+  },
+  "spread_unassigned": true
+}

@@ -1,0 +1,361 @@
+{
+  "sample_id": "PMC13530190:2",
+  "background": "We built a global dataset of road surface type (paved vs. unpaved) and approximate road width for about 9.2 million km of critical arterial roads. These are OpenStreetMap (OSM) highway classes motorway, trunk, primary and secondary, plus their link roads. Road geometries come from OSM. Surface type is inferred from 3–4 m resolution PlanetScope RGB satellite imagery using a fine-tuned Mask2Former semantic segmentation model, followed by geospatial post-processing that assigns each OSM segment a label of paved, unpaved or unknown. The model was trained on manually labeled imagery, with a training focus on the Global South (Africa in particular). Inference was run for two years, 2020 and 2024. Before this work, OSM surface tags covered only a minority (roughly 30–40%) of the global network and were thought to be often outdated.\n\nAccuracy validation: we built an independent human-validated ground-truth set of 2,628 road segments. Annotators labeled them using sub-meter high-resolution satellite imagery, and the segments were sampled for geographic diversity, including lower- and lower-middle-income regions. Both the model's predictions and the existing OSM surface tags were scored against this ground truth using overall accuracy (share of segments correctly labeled; higher is better). Results were broken down by continent (Africa, Asia, South America) and by road type.\n\nDevelopment analysis: for each country we computed pavedness, the share of paved length among paved plus unpaved length. We computed it separately for the total network, urban areas (defined using the GHS Urban Centre Database) and rural areas. We related country-level pavedness in 2024 to the Subnational Human Development Index (SHDI) using Pearson correlation, with polynomial and LOWESS fits for visualization.\n\nRate of improvement: we computed a normalized change in pavedness, (P2024 − P2020)/(1 − P2020), which expresses the 2020–2024 gain relative to the share still unpaved in 2020. Countries with baseline pavedness above 90% and less than 100 km of unpaved roads were excluded, since their small denominators make the metric unstable. Because a normalized change measure depends inherently on its baseline, we related it to SHDI with a partial correlation that controls for 2020 pavedness.",
+  "question": "On a human-validated ground-truth set of 2,628 arterial road segments, labeled from sub-meter imagery and sampled for geographic diversity including lower-income regions, we compare the overall accuracy of satellite-model surface predictions with that of existing OSM surface tags. The comparison is broken down by continent (Africa, Asia, South America) and road type. How will the two sources compare overall and across these breakdowns?",
+  "mcqs": [
+    {
+      "question": "On the 2,628-segment human-validated ground-truth set, how does overall accuracy of the satellite-model surface predictions compare with that of existing OSM surface tags, pooled across all segments?",
+      "options": [
+        "Satellite model is higher by more than 10 percentage points",
+        "Satellite model is higher by 2 to 10 percentage points",
+        "The two are within 2 percentage points of each other",
+        "OSM tags are higher by 2 to 10 percentage points",
+        "OSM tags are higher by more than 10 percentage points"
+      ],
+      "correct_option_text": "Satellite model is higher by more than 10 percentage points"
+    },
+    {
+      "question": "Across the three continents (Africa, Asia, South America), in how many does the satellite model have higher overall accuracy than OSM surface tags on the ground-truth set?",
+      "options": [
+        "All three continents",
+        "Exactly two continents",
+        "Exactly one continent",
+        "None of the three continents"
+      ],
+      "correct_option_text": "All three continents"
+    },
+    {
+      "question": "Across road types (motorway, trunk, primary, secondary, and links), how does the satellite model's accuracy advantage over OSM tags vary on the ground-truth set?",
+      "options": [
+        "Model beats OSM for every road type",
+        "Model beats OSM for most road types but not all",
+        "Model beats OSM for only a minority of road types",
+        "Model does not beat OSM for any road type"
+      ],
+      "correct_option_text": "Model beats OSM for every road type"
+    },
+    {
+      "question": "In the pooled ground-truth comparison, what is the satellite model's overall accuracy level?",
+      "options": [
+        "Below 80%",
+        "80% to under 85%",
+        "85% to under 90%",
+        "90% to under 95%",
+        "95% or higher"
+      ],
+      "correct_option_text": "85% to under 90%"
+    }
+  ],
+  "outputs": {
+    "Qwen 4 35B": {
+      "text": "## Headline prediction\n\nThe satellite model will beat existing OSM surface tags on the ground-truth set — overall, in all three continents, and on essentially every road class — but the margin will be highly uneven: largest in Africa and in densely-mapped-vs-staleness-sensitive contexts, smallest in South America, and smallest for high-class roads in well-mapped corridors.\n\nMy central point estimates (with ~80% intervals):\n\n| Stratum | Model accuracy | OSM tag accuracy | Gap |\n|---|---|---|---|\n| **Overall** | **~84%** (80–88) | **~68%** (58–75) | ~15 pp |\n| Africa | ~82% (78–87) | ~58% (48–68) | ~24 pp |\n| Asia | ~85% (81–89) | ~68% (58–77) | ~17 pp |\n| South America | ~87% (82–91) | ~74% (64–82) | ~13 pp |\n| Motorway | ~91% (87–94) | ~74% (64–83) | ~17 pp |\n| Trunk | ~89% (84–92) | ~72% (62–80) | ~17 pp |\n| Primary | ~85% (81–89) | ~69% (59–77) | ~16 pp |\n| Secondary | ~80% (75–85) | ~63% (53–72) | ~17 pp |\n\n## Reasoning behind each piece\n\n**Overall.** Two effects push OSM tags down: (a) coverage — only ~30–40% of the network is tagged, and tagging is heavily skewed to high-income and urban corridors, so a geographically-diverse validation set will hit many segments where the tag is absent or guessable; (b) staleness — where tags exist, most errors will be one-directional (roads paved since tagging). The model, trained with Africa-weighted emphasis and evaluated on sub-meter-validated truth at 3–4 m input, should land in the low-to-mid 80s: high enough to be reliable at network scale, but not near-perfect because 3–4 m imagery cannot resolve narrow roads under canopy, in deep shadow, or in dense informal settlement.\n\n**Africa.** Largest gap, and it is not close. Africa is simultaneously the region with the thinnest and oldest OSM surface tagging *and* the region the model was deliberately trained to fit. I'd put P(model exceeds OSM by >15 pp in Africa) at ~0.75–0.8, and P(model accuracy >80% in Africa) at ~0.8. Expect the model to be especially strong on unpaved *secondary/primary* roads in the Sahel, savanna and rural East Africa, where dirt/gravel laterite is spectrally distinctive. Residual model weakness in Africa will be shaded and canopy-covered roads in humid West and Central Africa, and dark-roof/peri-urban confusion in large cities.\n\n**Asia.** Moderate gap. Asia has the widest internal spread: pockets of excellent, recent tagging (India, parts of China and Southeast Asia via local mapping communities) where OSM tags could approach or match the model, versus large rural areas in Pakistan, Afghanistan, Myanmar, Mongolia and Papua where tags are sparse or decades old. I'd expect the *Asia* average to be pulled down by the latter. P(model wins in Asia) ≈ 0.9.\n\n**South America.** Smallest gap, and the stratum where the two sources are most likely to be within ~10 pp of each other. OSM mapping density is comparatively decent (Quito-to-Patagonia plus active local communities), and much of the region's arterial network is paved and easy for the model. Note the asymmetry: the *model* probably has its **highest** absolute accuracy in South America (open terrain, fewer narrow informally-settled corridors, less cloud than humid Africa), but OSM is relatively strongest here. P(model still wins in South America) ≈ 0.75–0.8 — this is the single most likely place for a surprise (near-parity, or OSM winning on motorway/trunk within metro areas).\n\n**By road type.** Accuracy should decline monotonically with road class for the *model* (motorway > trunk > primary > secondary > link), driven by width relative to the 3–4 m pixel and by adjacency to buildings/trees. Two competing effects on the OSM side balance out: higher classes are tagged more often (helping OSM accuracy) but also more often re-surfaced and re-used as a routing backbone for tagging bursts years ago (hurting it). Net: I expect a fairly flat gap by road class, roughly 15–20 pp, with perhaps the *smallest* gap on motorway/trunk in high-income-heavy samples and a somewhat *larger* gap on secondary and on link roads, where OSM tagging is patchiest.\n\nOne specification-dependent wrinkle worth flagging: **secondary unpaved roads may show the model's *highest* error rate in Africa** despite the low class, because dusty-surface roads in dry-season imagery, borrow-pit surfaces, and wide unpaved \"bazaar\" corridors can be misread either as paved (light concrete-coloured laterite) or as unknown.\n\n**Error direction.** For OSM tags I'd predict strongly asymmetric errors: most disagreements will be *model = paved, OSM = unpaved*, reflecting completed paving projects. That has a downstream consequence for the development analysis: any OSM-tag-derived pavedness will be biased **downward** relative to the model-based one, most severely in Africa and Asia, meaning the SHDI–pavedness relationship will likely be *stronger and less noisy* on model-based numbers.\n\n**Errors will not be independent.** The model and OSM will disagree most in exactly the places that matter for the pavedness analysis, so I'd expect a non-trivial fraction (~15–25% of the disagreement set) to be cases where the human validation in fact sides with the model — which is the substantive claim of the paper.\n\n## Main alternative scenarios\n\n1. **The comparison is restricted to segments that already carry an OSM tag.** This conditions on well-mapped (often higher-income, more urban) areas and would shrink the overall gap to perhaps 5–10 pp, and could produce near-parity in South America and Asia. Probability that the reported overall gap is <8 pp: ~0.2.\n2. **Untagged segments counted as incorrect for OSM.** Then OSM \"accuracy\" collapses to roughly its coverage rate on the sample — plausibly 35–55% — and the headline becomes a coverage-plus-accuracy story rather than a pure accuracy comparison. Probability: ~0.15.\n3. **\"Unknown\" model outputs handled as a separate class rather than scored wrong.** If unknowns are excluded, model accuracy rises a few points (perhaps to ~86–88%); if scored as wrong it falls. This alone could move the model number by 3–6 pp in either direction.\n4. **Small effective sample per cell.** With 2,628 segments split 3 ways × 5 road classes, some cells will be under 50 segments; ±10 pp cell-level noise is normal. I would not be surprised if the Africa-vs-South-America ordering of the *gap* flips with resampling, even though I'm confident in its sign on average.\n5. **Model slightly beats nothing in one stratum but loses overall on one particular cell** — e.g., motorway+trunk in South America or East Asia, where competent recent tagging exists. Probability that OSM wins in at least one displayed continent×class cell: ~0.5.\n\n## Confidences I'd attach\n\n- P(model accuracy higher than OSM overall) ≈ **0.96**\n- P(model higher in Africa) ≈ **0.97**; P(Asia) ≈ **0.90**; P(South America) ≈ **0.78**\n- P(overall gap between 10 and 25 pp) ≈ **0.7**\n- P(model overall accuracy falls in 80–88%) ≈ **0.65**\n- P(OSM overall accuracy falls in 60–75%, conditional on tagged-only scoring) ≈ **0.7**\n- P(\"Africa has the largest gap of the three\") ≈ **0.8**; P(\"South America the smallest\") ≈ **0.65**\n\nThe narrative the paper can defend with high confidence is: *satellite inference recovers surface type for ~85% of arterial segments globally, versus ~2/3 for existing tags, with the largest gains where tagging is thinnest and oldest — and this coverage is unquestionably the bigger win than the accuracy win, since ~60–70% of the network formerly had no surface information at all.*",
+      "probabilities": [
+        [
+          0.78,
+          0.175,
+          0.025,
+          0.015,
+          0.005
+        ],
+        [
+          0.71,
+          0.236,
+          0.048,
+          0.006
+        ],
+        [
+          0.9,
+          0.087,
+          0.011,
+          0.002
+        ],
+        [
+          0.175,
+          0.417,
+          0.327,
+          0.076,
+          0.005
+        ]
+      ]
+    },
+    "Inkling 2 Mini": {
+      "text": "Expected pattern: **the Satellite/Mask2Former surface prediction should beat OSM surface tags clearly**, with the gap largest where OSM coverage/tag reliability is worst. I’d score it with explicit ranges, because the exact figure depends on scoring missing OSM tags as wrong vs. scoring only tagged segments.\n\n| Scope | Satellite-model accuracy | OSM surface-tag accuracy | Expected model lead |\n|---|---:|---:|---:|\n| Overall N=2,628 | ~83–88% | ~45–60% if missing/unparseable tags count as incorrect; ~70–80% if restricted to tagged segments | ~+30–35 pts all-segment; ~+7–15 pts tagged-only |\n| Africa | ~85–90% | ~35–50% all-segment; ~60–75% tagged-only | ~+35–40 pts |\n| Asia | ~81–87% | ~55–70% all-segment; ~75–85% tagged-only | ~+20–25 pts |\n| South America | ~83–89% | ~60–75% all-segment; ~75–85% tagged-only | ~+15–20 pts |\n\nBy road class/highway type, the model’s advantage should mostly come from sparse/outdated OSM tagging rather than from OSM being perfect on tagged roads:\n\n- **Motorway/trunk**: both high; model ~90–95%, OSM ~65–80% all-segment / ~85–90% tagged-only. **Smallest gap**, ~+10–20 pts.\n- **Primary**: model ~85–91%, OSM ~55–70% all-segment / ~75–85% tagged-only. **Larger gap**, ~+20–30 pts.\n- **Secondary**: model ~80–88%, OSM ~40–60% all-segment / ~65–80% tagged-only. **Large gap**, ~+25–35 pts.\n- **Link roads**: model ~72–84%, OSM ~35–55% all-segment / ~60–75% tagged-only. **Largest/most uncertain gap**, ~+30–40 pts, because short narrow connectors are also harder for 3–4 m imagery.\n\nCalibration note: if the study scored OSM only where an OSM surface tag exists, OSM’s overall number would be materially higher and the model lead smaller, but the ranking would still be **model > OSM overall**, with the biggest difference in **Africa** and in **rural/secondary/link segments**, and the smallest difference in **South America** and on **motorways/trunks**. The model’s errors should concentrate on narrow/short segments, gravel/unpaved roads with low spectral contrast, and urban or confused-vegetation settings; OSM’s errors should be dominated by missing tags and stale local tags, not by large misclassification of well-tagged high-order roads.",
+      "probabilities": [
+        [
+          0.962,
+          0.031,
+          0.004,
+          0.002,
+          0.001
+        ],
+        [
+          0.968,
+          0.028,
+          0.003,
+          0.001
+        ],
+        [
+          0.952,
+          0.044,
+          0.003,
+          0.001
+        ],
+        [
+          0.005,
+          0.39,
+          0.59,
+          0.014,
+          0.001
+        ]
+      ]
+    },
+    "Inkling 2 Small": {
+      "text": "My calibrated prediction is that **the satellite model will beat existing OSM surface tags overall, with the largest gains in Africa and on lower-class arterial roads**.\n\n| Breakdown | Expected result | Chance model is more accurate |\n|---|---|---|\n| **Overall** | Model roughly **82–88%** accurate; OSM roughly **65–75%**, a **10–20 point** model advantage | ~85–90% |\n| **Africa** | Model roughly **80–88%**; OSM roughly **55–70%**; model advantage of about **15–25 points** | ~85–90% |\n| **Asia** | Both stronger, but model likely ahead: **82–90% vs. 65–80%**, about a **5–15 point** edge | ~70–80% |\n| **South America** | Broadly similar to Asia: **83–91% vs. 70–82%**, about a **5–15 point** edge | ~70–80% |\n| **Motorways/trunk roads** | Both near a high-accuracy ceiling; **88–94% vs. 80–90%**; model’s edge only a few points, possibly a statistical tie | ~60–70% |\n| **Primary roads** | Model **82–89%** vs. OSM **65–80%**, typically a **10–15 point** edge | ~75–85% |\n| **Secondary roads** | Largest or near-largest model advantage: **78–87% vs. 55–75%**, roughly **10–25 points** | ~80–90% |\n| **Link roads** | Direction unclear but model more likely ahead: roughly **75–86% vs. 60–78%**, a **5–15 point** edge | ~65–75% |\n\nThe likely pattern is therefore:\n\n- **Model > OSM overall**, probably by a clear rather than marginal margin.\n- **Model >> OSM in Africa**, reflecting both the training emphasis and weaker or older OSM coverage.\n- **Model ≥ OSM in Asia and South America**, but with smaller margins.\n- **Model’s advantage grows from motorways toward secondary roads** because high-class roads are more uniformly paved and OSM tags for them are probably more complete and current.\n- The main plausible exception is a **temporary OSM advantage or tie on motorways or link roads**, not a broad reversal.\n\nTreating the subgroup percentages as approximate prediction intervals rather than precise estimates, I would assign about an **85% probability** that the model wins overall and roughly a **70–90% probability** that it wins each broad road-type or continental comparison. Exact gaps will depend substantially on how missing OSM tags and model “unknown” predictions are scored.",
+      "probabilities": [
+        [
+          0.73,
+          0.14,
+          0.06,
+          0.05,
+          0.02
+        ],
+        [
+          0.53,
+          0.36,
+          0.09,
+          0.02
+        ],
+        [
+          0.29000000000000004,
+          0.57,
+          0.13000000000000003,
+          0.010000000000000028
+        ],
+        [
+          0.04,
+          0.46,
+          0.46,
+          0.039,
+          0.001
+        ]
+      ]
+    },
+    "Qwen 4 35B (Ours)": {
+      "text": "## Predicted outcome\n\n**Bottom line: the satellite-model predictions will beat the existing OSM surface tags decisively — overall and in essentially every continent-level and road-type breakdown.**\n\n### Expected pattern\n\n**Overall (all 2,628 segments)**\n- Model accuracy: roughly **0.85–0.95** (most likely ~0.90)\n- OSM tag accuracy: roughly **0.5–0.7** (most likely ~0.6)\n- Margin: model higher by ~20–35 percentage points. This is the headline result the paper builds its whole contribution on (\"OSM tags cover only a minority and are outdated\"), so the direction is near-certain.\n\n**By continent**\n- Model > OSM in **Africa, Asia, and South America**, with the largest gap in **Africa** (worst OSM completeness/accuracy for arterial roads there) and likely the smallest gap in Asia or South America.\n- Model accuracy will also be relatively strongest in Africa, consistent with the training focus on Global South imagery; I'd predict Africa is where the model is closest to (or at) its ceiling and where OSM tags look worst.\n\n**By road type**\n- Model > OSM for **motorway, trunk, primary, secondary** (and links). Both sources will score highest on motorway/trunk (wide, easily identifiable, well-tagged in high-income parts of the sample) and lowest on secondary/links.\n- I would not be surprised if the model–OSM gap is widest on primary/secondary and narrowest on motorway/trunk.\n\n### Calibration\n\n| Claim | Probability |\n|---|---|\n| Model overall accuracy > OSM tag overall accuracy | ~0.96 |\n| Model higher overall accuracy with margin ≥10 points | ~0.88 |\n| Model beats OSM in **all three** continents | ~0.80 |\n| Model beats OSM in **all** road-type categories | ~0.70 |\n| Largest gap in Africa | ~0.55 |\n| Some single breakdown where OSM tags actually win (e.g., one continent or one road class in a well-mapped region) | ~0.20–0.30 |\n\nThe residual uncertainty is not about direction but about (a) whether OSM tags edge out the model on some high-tagging-density subset, and (b) the exact gap sizes. A plausible alternative outcome (~10–15%) is something like \"model ≈ OSM tags on motorways/highways but far better on secondary links in Africa,\" which would still support the paper's thesis.",
+      "probabilities": [
+        [
+          0.88,
+          0.07,
+          0.02,
+          0.02,
+          0.01
+        ],
+        [
+          0.8,
+          0.175,
+          0.02,
+          0.005
+        ],
+        [
+          0.7,
+          0.27,
+          0.025,
+          0.005
+        ],
+        [
+          0.01,
+          0.05,
+          0.44,
+          0.44,
+          0.06
+        ]
+      ]
+    },
+    "Inkling 2 Mini (Ours)": {
+      "text": "Calibration: I don’t know the actual 2020–2024 outcome, so this is a forecast.\n\n**Prediction: satellite‑model surface predictions substantially outperform OSM surface tags overall, and across Africa, Asia, South America, and road type; the margin is largest in lower‑income Global South regions (Africa in particular), where OSM tags are sparsest and most outdated.**\n\nI assign **P(model outperforms overall and across breakdowns) ≈ 0.75–0.80**, and **P(OSM tags validate better or results are mixed) ≈ 0.20–0.25.\n\nReasoning: the background already reports OSM surface tags cover only ~30–40% and are often outdated; sub‑meter/high‑res imagery plus a fine‑tuned Mask2Former is likely clearly better at paved vs. unpaved; the Global South margin likely widens because OSM tags are sparse/stale there. Main risk: OSM tags are dense and current in developed regions, so they could validate similarly or better overall; the model could also overfit or show small gains there.\n\nConfidence: medium-high, but not near 1.0 because the actual data could reverse this clean story, especially in well‑mapped, developed networks.",
+      "probabilities": [
+        [
+          0.65,
+          0.22,
+          0.08,
+          0.04,
+          0.01
+        ],
+        [
+          0.83,
+          0.12,
+          0.035,
+          0.015
+        ],
+        [
+          0.82,
+          0.14,
+          0.03,
+          0.01
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ]
+    },
+    "Inkling 2 Small (Ours)": {
+      "text": "## Prediction\n\n**Directional outcome:** The satellite model will outperform existing OSM surface tags overall and across essentially all breakdowns (continent and road type). The model should achieve substantially higher accuracy on the 2,628 independently labeled arterial segments, recovering correct classifications that OSM misses or records as outdated.\n\n**Likely details:**\n- Overall accuracy gains likely range from roughly 10 to 30+ percentage points over OSM tags (e.g., model ~85–95% vs. OSM ~60–75%).\n- The improvement should be largest in Africa and likely for lower-order road classes (secondary or primary roads), since those are where OSM tagging coverage is poorest and model training data was focused.\n- In Asia and South America, the model should still win but possibly by smaller margins, as OSM data coverage tends to be better in those regions.\n- For road types, the model likely performs robustly across motorway, trunk, primary, secondary, and their links, though it may struggle with very short or narrow segments (especially link roads).\n- There is a meaningful probability (perhaps ~15–25%) of at least one subgroup reversal where OSM tags outperform the model — e.g., motorways, if model confusion between sealed roads and improved dirt surfaces is problematic in that class.\n- Confidence: Directionality across all breakdowns is high-confidence (~80–85%). Exact percentages, and whether any subgroup exception exists, is medium-to-low confidence.",
+      "probabilities": [
+        [
+          0.9,
+          0.087,
+          0.008,
+          0.004,
+          0.001
+        ],
+        [
+          0.95,
+          0.047,
+          0.002,
+          0.001
+        ],
+        [
+          0.86,
+          0.136,
+          0.003,
+          0.001
+        ],
+        [
+          0.015,
+          0.08,
+          0.41,
+          0.415,
+          0.08
+        ]
+      ]
+    },
+    "Claude Haiku 5.5": {
+      "text": "**Prediction: the satellite model will beat the existing OSM surface tags overall and in most breakdowns, with the gap largest in Africa and on secondary and link roads.**\n\n**Overall**\n- Satellite model: about 88–93% overall accuracy (point estimate ~90%).\n- Existing OSM tags: about 65–80% (point estimate ~72%), depending on how untagged segments are scored. If \"unknown\" or missing tags count as incorrect, OSM falls toward the low end.\n- Expected gap: roughly 10–25 percentage points in the model's favor. I'm fairly confident (~80%) the model wins overall.\n\n**By continent**\n- **Africa:** largest gap. OSM tags are sparsest and most outdated here, and the model was trained with a focus on Africa. Expect the model to be ~88–92% and OSM to be noticeably lower, possibly 55–70%.\n- **Asia and South America:** the model should still lead, with smaller gaps (roughly 5–20 points). OSM tags are more complete in these regions, so they should score higher than in Africa.\n\n**By road type**\n- **Motorway and trunk:** both sources are closest to their ceilings here. OSM tags are most complete on these classes, so the gap is smallest, and the model may only match or narrowly beat OSM.\n- **Primary and secondary (and their links):** larger gaps, because OSM tags are more often missing or stale on lower-tier roads, where the model's advantage is greatest.\n\n**Caveats**\n- Paved roads dominate arterial networks, so a trivial \"everything is paved\" baseline scores well. Accuracy alone can hide weak unpaved-road detection, so per-class precision and recall matter.\n- The 2,628 segments are split across three continents and several road types, so many cells will have small samples and wide confidence intervals. Individual cells could show reversals or ties, especially for motorways and trunk roads. The overall and continental-level direction should be more robust than any single cell.\n- Scoring conventions for unknown labels will strongly affect the OSM numbers, so the size of the gap is more uncertain than its direction.",
+      "probabilities": [
+        [
+          0.72,
+          0.07,
+          0.12,
+          0.065,
+          0.025
+        ],
+        [
+          0.72,
+          0.2,
+          0.065,
+          0.015
+        ],
+        [
+          0.34,
+          0.6,
+          0.05,
+          0.01
+        ],
+        [
+          0.002,
+          0.008,
+          0.425,
+          0.55,
+          0.015
+        ]
+      ]
+    },
+    "Claude Opus 5.5": {
+      "text": "## Prediction\n\n**Overall:** The satellite model will have higher overall accuracy than the existing OSM surface tags. My estimate is that the model reaches roughly 90–95%. OSM tags will likely score around 80–88% on the segments where they exist. If untagged segments are counted as failures, OSM's effective accuracy drops much further, below about 50%, and the gap becomes very large. Most of the reported advantage probably comes from the model being both more complete and more current, not only from better per-segment correctness.\n\n**By continent:**\n- **Africa** will show the largest gap in the model's favour, perhaps 10–20 percentage points. Reasons:\n  - The training data focused on Africa.\n  - OSM tags there are sparse and often stale. Paving between tagging and 2024 makes \"unpaved\" tags wrong, and default or careless \"paved\" tagging also causes errors.\n  - Paved/unpaved contrast is usually clear at 3–4 m resolution.\n- **Asia** will show a smaller but still positive margin for the model, around 5–10 points. Most arterials there are paved, which inflates both sources' accuracy. Errors concentrate in South and Southeast Asia, where cloud, haze, dense urban occlusion and narrow secondary roads are common.\n- **South America** will be the closest contest. The model is still likely ahead or about equal. However, OSM tags may be relatively good in some countries (e.g., Brazil, Argentina, Chile), and there is some chance OSM matches or slightly exceeds the model there. Long unpaved secondary roads, such as red-earth or gravel roads in Brazil and Bolivia, are a place where the model can clearly win.\n\n**By road type:**\n- **Motorway and trunk (and their links):** both sources will be very accurate, around 95% or more, with little difference. These roads are almost all paved and well tagged. The model's residual errors here come from narrow link roads, overpasses, shadows and tree cover.\n- **Primary:** the model will have a moderate advantage.\n- **Secondary:** this class will show the largest gap and the lowest absolute accuracies for both sources. It has the most unpaved length, the most recent upgrades and the poorest OSM tagging. The model might score around 85–90% here, while OSM would be well below that.\n\n**Error character:** The model's main weakness will be a mild bias toward calling some unpaved roads paved, or the reverse, on narrow or tree-covered segments. It will also leave some segments labelled \"unknown,\" which depresses accuracy if those are scored as incorrect. OSM's main weakness will be outdated labels.\n\n**Summary:** The model is consistently better or equal everywhere. Its advantage is greatest in Africa and on secondary roads, and smallest (near parity) on motorways and trunks and in parts of South America.",
+      "probabilities": [
+        [
+          0.731,
+          0.257,
+          0.009,
+          0.002,
+          0.001
+        ],
+        [
+          0.708,
+          0.28,
+          0.01,
+          0.002
+        ],
+        [
+          0.273,
+          0.65,
+          0.075,
+          0.002
+        ],
+        [
+          0.001,
+          0.002,
+          0.045,
+          0.893,
+          0.059
+        ]
+      ]
+    },
+    "GPT-6 Luna": {
+      "text": "**Prediction:** the satellite model will have higher overall accuracy than existing OSM surface tags, and will probably lead in each continent and road-type breakdown. I’d put fairly high confidence—roughly **80–90%**—on an overall model advantage, but less confidence in the size of the gap within any one subgroup.\n\n- **By continent:** I expect the clearest advantage in **Africa**, where OSM surface tagging is likely weakest and the model had a training focus. I also expect a lead in **Asia**. A lead in **South America** is more likely than not, though the gap may be smaller or less certain.\n- **By road type:** The model will probably be most accurate in absolute terms on the more visually distinct **motorways and trunk roads**. Its *advantage over OSM* may be greatest on **secondary roads**, where surface tags are less complete or current, even though those roads are harder for the image model to classify. Link-road results may be noisier because those segments can be short and heterogeneous.\n\nI would not predict a precise accuracy difference without the validation results. Also, the comparison depends on how missing OSM tags are handled: counting them as failures makes the model’s advantage look larger, while comparing only segments with an OSM tag measures accuracy on OSM’s selected, tagged subset and may narrow the gap.",
+      "probabilities": [
+        [
+          0.4,
+          0.4,
+          0.13,
+          0.05,
+          0.02
+        ],
+        [
+          0.55,
+          0.36,
+          0.07,
+          0.02
+        ],
+        [
+          0.55,
+          0.4,
+          0.04,
+          0.01
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ]
+    },
+    "GPT-6.2 Astra": {
+      "text": "**I’d give existing OSM tags about a 65% chance of having higher overall accuracy than the satellite model on segments where a tag is present.** My best guess is an OSM edge in Africa, Asia, and South America, though I’m least confident about Africa, where the model’s training was concentrated.\n\nBy road class, I’d expect both sources to score highly on motorways and trunks: most are paved, and wide carriageways are easier to resolve in the imagery. I’d favor OSM more clearly on secondary roads, with primary roads in between. A narrow road can span only a few PlanetScope pixels, so roadside soil or vegetation can obscure the surface signal. I’m less confident that OSM wins *every* subgroup than that it wins overall.\n\nThat prediction concerns **accuracy conditional on having a tag**. It is consistent with the satellite model’s main advantage being coverage: it can supply a surface estimate for roads where OSM has none.",
+      "probabilities": [
+        [
+          0.04,
+          0.16,
+          0.28,
+          0.44,
+          0.08
+        ],
+        [
+          0.05,
+          0.15,
+          0.36,
+          0.44
+        ],
+        [
+          0.04,
+          0.16,
+          0.53,
+          0.27
+        ],
+        [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      ]
+    }
+  }
+}

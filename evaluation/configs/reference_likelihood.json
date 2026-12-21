@@ -1,0 +1,25 @@
+{
+  "evaluator": "base_model_perplexity",
+  "prediction_format": "calibrated",
+  "base_model": {
+    "model": "Qwen/Qwen3.5-35B-A3B-Base",
+    "backend": "vllm",
+    "base_url": "http://127.0.0.1:8001/v1",
+    "max_model_len": 65536,
+    "concurrency": 64,
+    "request_timeout_seconds": 600
+  },
+  "predictor": {
+    "base_url": "http://127.0.0.1:8000/v1",
+    "model": "shash42/decision-assistant-35b",
+    "reasoning_effort": "high",
+    "temperature": 1,
+    "top_p": 1,
+    "max_tokens": 8192,
+    "backend": "prime_qwen4",
+    "tokenizer": "Qwen/Qwen4-35B-A3B",
+    "max_tokens_by_domain": {
+      "science": 16384
+    }
+  }
+}

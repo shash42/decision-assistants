@@ -1,0 +1,5 @@
+tinker==0.42.0
+tinker-cookbook==0.8.0
+tml-renderers==0.5.0
+torch==2.14.0
+wandb==0.31.3

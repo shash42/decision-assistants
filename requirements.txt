@@ -1,0 +1,6 @@
+anthropic
+httpx
+numpy
+openai
+pyarrow
+huggingface_hub

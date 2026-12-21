@@ -1,0 +1,13 @@
+Grade the Prediction against the Original effect question and its background. Ignore the Downstream questions and previous probability estimates. Assess writing and relevance without judging whether the forecast will come true.
+
+Grade each criterion independently across the whole forecast. For each criterion, return 1 if there is a clear violation and 0 otherwise.
+
+- avoidable_passive_indirect_voice — Flag where the wording unnecessarily uses passive voice, e.g. when the agent is known, it should use active voice. Also when the query is in first person it should address the user directly, flag if it doesn't unless you think its reasonable for some sample specific context reasons.
+- not_crisp — Flag a passage if it could be substantially more direct while preserving all of its relevant information, as the wording is roundabout. Do not penalize an important distinct scenario, a meaningful caveat, or a useful explanation that adds information.
+- not_specific — The prediction is too vague, missing details the intended human user would want to see. Qualitative forecasts, ranges, and verbalized uncertainty (e.g. likely instead of exact probabilities) are fine, don't penalize them.
+- not_clearly_explained — The prediction lacks important reasoning links and makes large conceptual jumps that are hard to understand for the intended human user. A brief reason is enough when it makes the connection apparent. The same explanation can support more than one prediction.
+- unplain_language — The answer coins labels or catchphrases, uses empty buzzwords, or substitutes metaphorical headings for the topic. Established technical terms, ordinary idioms, and descriptive headings are fine.
+- incoherent — Broken or nonsensical sentences, stray fragments, switches to another language, contradictions, or misread facts from the question materially disrupt understanding. Brief clear sentences, minor typos, and awkward but understandable wording are fine.
+- irrelevant_to_original_question — The claim or its supporting material is irrelevant to answering the original question. For example, in science, flag predictions about other experiments, setups, or ablations in the background when they do not help explain the prediction actually requested. It is fine to discuss these as important latent variables for the main prediction.
+
+Return only one JSON object with exactly these fields: avoidable_passive_indirect_voice, not_crisp, not_specific, not_clearly_explained, unplain_language, incoherent, irrelevant_to_original_question. Use the JSON number 0 or 1 for every field.

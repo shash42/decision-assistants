@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+runs/
+*.parquet
+data/
+.pytest_cache/
+.ruff_cache/

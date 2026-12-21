@@ -1,0 +1,432 @@
+{
+  "sample_id": "1c60176ff91b67c5a36b1e66c74c653189413886567936a8b1cfc0c991f0e971:2",
+  "background": "We are the German federal government. On August 4, police found and disabled an explosives-laden drone near a Ukrainian cargo plane in the secure cargo area of Leipzig/Halle Airport. The airport is a military freight hub for Germany and NATO allies and a base for Ukrainian cargo aircraft. Our investigators have identified two suspects from DNA traces: a Russian whom they link to Russian military intelligence and suspect of coordinating logistics, and a Belarusian national. The police and intelligence findings and the pattern of the attempted attack point to Russian state involvement, but the criminal investigation is still open. Germany is a major supporter of Ukraine and has faced a rise in suspected sabotage and other hostile activity. Our chancellor has warned publicly that those behind hybrid attacks will face consequences, without naming a perpetrator in the Leipzig case. We have been consulting our EU and NATO partners. Relations with Moscow are already strained: in 2023 Russia capped staffing at German institutions, including the Goethe-Institut, and we reduced our official presence in Russia to our embassy in Moscow and our consulate-general in St. Petersburg. We in turn limited Russia to one consulate-general and its embassy in Germany. We are weighing whether to name Russia publicly and announce a package that would close its Bonn consulate-general on September 18, end the agreement governing the Russian House in Berlin, tighten entry controls for Russian nationals, increase pressure on Russia’s shadow fleet, and seek additional EU sanctions listings related to hybrid attacks.",
+  "question": "If we publicly attribute the Leipzig attempt to Russia and announce this package, what effect, if any, will it have on the Goethe-Institut’s operations in Russia over the following two weeks?",
+  "mcqs": [
+    {
+      "question": "By 2026-09-15, will Russian authorities order the closure of any Goethe-Institut premises or branch in Russia after Germany's attribution and package announcement? (Forecast cutoff: 2026-09-15)",
+      "options": [
+        "No closure order issued for any Goethe-Institut site",
+        "Closure ordered for some but not all Goethe-Institut sites",
+        "Closure ordered for all Goethe-Institut operations in Russia",
+        "Goethe-Institut suspends sites itself without any Russian order"
+      ],
+      "correct_option_text": "Closure ordered for all Goethe-Institut operations in Russia"
+    },
+    {
+      "question": "On 2026-09-15, what will be the operating status of Goethe-Institut activities in Russia? (Forecast cutoff: 2026-09-15)",
+      "options": [
+        "Operating with services unchanged from before the announcement",
+        "Operating with some classes, exams or events curtailed or suspended",
+        "All Goethe-Institut sites in Russia closed or suspended",
+        "None of the above"
+      ],
+      "correct_option_text": "All Goethe-Institut sites in Russia closed or suspended"
+    },
+    {
+      "question": "By 2026-09-15, what is the most severe new staffing measure Russia takes against Goethe-Institut personnel in Russia? (Forecast cutoff: 2026-09-15)",
+      "options": [
+        "Reported expulsion, visa denial or forced departure of Goethe-Institut staff",
+        "Announcement of a new lower cap on Goethe-Institut staff",
+        "No new staffing measure against Goethe-Institut personnel"
+      ],
+      "correct_option_text": "Reported expulsion, visa denial or forced departure of Goethe-Institut staff"
+    },
+    {
+      "question": "By 2026-09-15, will a Russian government official publicly threaten or name the Goethe-Institut in connection with retaliation for Germany's measures? (Forecast cutoff: 2026-09-15)",
+      "options": [
+        "Foreign Ministry explicitly names Goethe-Institut as a possible retaliation target",
+        "Other Russian official or state body names Goethe-Institut in this context",
+        "Retaliation threatened generally, with no mention of Goethe-Institut",
+        "No Russian official retaliation statement made"
+      ],
+      "correct_option_text": "Foreign Ministry explicitly names Goethe-Institut as a possible retaliation target"
+    },
+    {
+      "question": "By 2026-09-15, will the Goethe-Institut publicly announce changes to its programming in Russia, such as suspended courses, exams or events? (Forecast cutoff: 2026-09-15)",
+      "options": [
+        "Announces suspension of all programming in Russia",
+        "Announces suspension or cancellation of some courses, exams or events",
+        "Publicly states operations continue unchanged",
+        "Makes no public statement about Russia operations"
+      ],
+      "correct_option_text": "Announces suspension of all programming in Russia"
+    }
+  ],
+  "outputs": {
+    "Qwen 4 35B": {
+      "text": "## Short answer\n\nWithin a two‑week window: expect **essentially no material change to the Goethe‑Institut's operations in Russia**, and only a modest rise in harassment and administrative friction. The constraint on those operations is Moscow, not Berlin, and Moscow's retaliatory levers this round will most likely be spent on German diplomatic staffing and visas rather than on a cultural institute it has not yet ordered shut.\n\n## Why the effect is likely to be small\n\n1. **The base case is already degraded.** Since the 2023 staffing caps and the general contraction, the institute is running at a fraction of pre‑2022 capacity: reduced local staff, limited in‑person programming, heavy reliance on online formats and a small partner network. There is little left to shut down, so the marginal damage from a German attribution is small.\n2. **Nothing in the announced package withdraws the Goethe‑Institut.** The package targets Russian institutions in Germany (Bonn consulate‑general, Russian House agreement, visas, shadow fleet, listings). Cultural institutes in Moscow remain open because *we* have kept them open. That is asymmetric leverage in our favour, and it does not change on announcement.\n3. **Reciprocity channels elsewhere.** If Russia answers a Bonn closure, the cheap and traditional response is against our Moscow embassy and St. Petersburg consulate‑general: *persona non gratas*, staffing quotas, consular access friction. Goethe‑Institut staff are not diplomatic personnel and are therefore a second‑tier target.\n4. **Timing.** A two‑week window barely contains the actual decision point (18 September, Bonn). Russian formal instruments — foreign‑agent or \"undesirable organisation\" proceedings, lease and registration problems, court liquidation — take weeks to months and are usually telegraphed rhetorically first. Expect statements, not documents.\n5. **Russia has an incentive to stay deniable.** It prefers pre‑textual, plausibly deniable measures (already‑open tax, migration, permits and customs files pushed simultaneously) over a headline closure that reads as capitulation to our accusation.\n\n## Calibrated probabilities for the 14 days after announcement\n\n| Effect | Probability |\n|---|---|\n| Formal Russian decision halting or \"suspending\" all Goethe operations (undesirable‑organisation status, revocation of registration/accreditation, ordered closure) | **~10%** (5–15%) |\n| New binding *status* restriction that does not itself close the site (foreign‑agent designation initiated, audit demand, mandatory \"registration\" repapering) | **~15%** |\n| Measurable step down in public programming in the window (cancellations, refused venue permits, partners pulling out) | **~15%** |\n| Intensified informal harassment against already‑pending files: faster tax/migration inspections, account and payment delays, refusal or long delay of visas for staff and visiting programme partners | **~40%** (30–50%) |\n| Precautionary self‑suspension or reduction by the institute itself (staff risk calculus, security advice, travel and payment difficulty) | **~20%** |\n| Explicit Russian linkage statement threatening the Goethe‑Institut as reciprocity, without follow‑through in the window | **~45%** |\n| Net operational change detectable and attributable within 14 days | **~20–25%** |\n\nHorizon note: the 14‑day figure understates the trend. Over two to three months, the probability of a substantial curtailment rises to roughly **40–55%**, because Russian practice is to let a tit‑for‑tat round settle and then execute.\n\n## What would move the estimate up\n\n- If our announcement includes any language that lumps the Goethe‑Institut in with state bodies, or if Russian media amplifies a narrative of the institute as an intelligence platform.\n- If the EU listings include individuals with Russian cultural‑sector portfolios (Roskomnadzor, Rossotrudnichestvo, institute directors) — a listing can freeze the institute's Russian counterparties instantly.\n- If Russia is already mid‑process on German institutes and our attribution simply removes the excuse for delay.\n- Visible German staff departures or evacuation reporting, which Russia would use as proof and could accelerate.\n\n## Indicators to watch, in order\n\n1. Russian MFA statements in the first 72 hours naming cultural institutes (not just diplomatic staff).\n2. Simultaneous, pre‑textual inspections or \"accountant checks\" opening at Goethe addresses in Moscow and St. Petersburg.\n3. Rosobrnadzor/Ministry of Justice activity on accreditation or registration.\n4. Russian partner venues and universities cancelling scheduled joint events.\n5. Visa processing times for programme participants.\n6. Behaviour toward our St. Petersburg consulate — if Russia hits consular staffing hard, cultural pressure usually follows within a few weeks; if it doesn't, the institute is likely to be left alone for now.\n\n## Implication for our decision\n\nIf preserving the Goethe‑Institut's residual presence matters to us, the package can be made to protect it explicitly: attribute to state organs and named individuals rather than to \"Russia\" or \"Russians\" broadly, state in the readout that German cultural and educational work in Russia is not a target and will not be withdrawn, and coordinate the messaging with French and Polish counterparts so the response reads as a diplomatic‑staffing dispute rather than an information‑space campaign. Separately, pre‑position contingencies that do not require a Berlin decision in the crisis moment: remote‑first programming, a partner list that can operate without local legal personality, banking and payment routes that survive sanctions compliance screening, and a travel plan for the remaining staff.",
+      "probabilities": [
+        [
+          0.78,
+          0.04,
+          0.1,
+          0.08
+        ],
+        [
+          0.74,
+          0.14,
+          0.11,
+          0.01
+        ],
+        [
+          0.18,
+          0.04,
+          0.78
+        ],
+        [
+          0.35,
+          0.1,
+          0.4,
+          0.15
+        ],
+        [
+          0.06,
+          0.13,
+          0.07,
+          0.74
+        ]
+      ]
+    },
+    "Qwen 4 35B (RL without writing feedback)": {
+      "text": "## Assessment\n\n**Bottom line:** A public attribution plus this package very likely pushes the Goethe‑Institut toward a forced exit or effective suspension of operations in Russia within the two‑week window. My central prediction is that the Institute's Russian programming is shut down or reduced to a shell — driven most likely by a Russian blacklist/registration‑revocation/expulsion order, possibly reinforced by a pre‑emptive wind‑down by the Institute itself once it becomes clear retaliation is coming.\n\n### Why\n\n1. **Reciprocity is the established mechanism, and the trigger targets the exact same institutional category.** The package attacks Moscow's cultural/diomatic presence in Germany (Bonn consulate‑general, the Russian House agreement) while raising entry controls on Russians. In every recent German–Russian escalation cycle, Moscow has answered constraints on Goethe‑Institut / German Council–type bodies by tightening the same bodies' operating conditions — staff caps in 2023 being the clearest precedent. The Institute is the natural, cheap, high‑visibility retaliation target.\n\n2. **The package is dated and asymmetric.** Closure of Bonn on 18 September hands Russia an obvious \"clock\": it can pre‑empt the loss of its own consulate by closing the counterpart German institution first, saving face. That strongly favours action *within* the two weeks rather than after.\n\n3. **Attribution plus allied backing removes Moscow's ability to wait it out.** Naming Russia on a kinetic sabotage attempt, alongside shadow‑fleet pressure and EU hybrid‑attack listings, signals a broader rupture. Historically, when Berlin has framed actions as responses to Russian state aggression, Russian responses against German cultural institutions have escalated rather than paused.\n\n4. **Capacity to deliver a hard blow already exists.** Russia has pre‑existing leverage: staffing ceilings, accreditation/registration regimes, tax and lease inspections, banking pressure, and travel restrictions on local staff. Converting that into a de facto shutdown takes days, not months.\n\n### Distribution over 1 Sep – 15 Sep 2026\n\n| Outcome | My probability |\n|---|---|\n| Institute effectively ceases operations in Russia (all/most offices closed, staff expelled or ordered out, courses and events halted) — by coercive order or pre‑emptive self‑closure | **50%** |\n| Major partial curtailment: loss of one or more city venues, end of German courses/events, expulsions of local staff, but a degraded Moscow residue continues | 22% |\n| No material change beyond rhetoric/diplomatic protests; operations continue at the reduced level set in 2023 | 23% |\n| Soft or improved outcome ( Russia holds back, e.g. pre‑occupied or restarting a negotiation track that protects cultural channels) | 5% |\n\n**~72%** chance of a clear, coercively imposed retreat of Goethe‑Institut operations; **~50%** that it is a full or near‑full exit rather than partial.\n\n### Calibration caveats\n- The largest risk to my central call is **timing, not direction**: Moscow could issue a symbolic \"reciprocal\" announcement late on 18 September or later, landing outside the window, in which case the question resolves as \"no material change\" even though the trajectory is the same.\n- If the Bonn closure and the Russian House termination are announced as *already‑agreed, non‑negotiable dates*, retaliation accelerates; if there is any publicly visible parallel channel (penalty‑prisoner talks, prisoner exchange, energy/maritime deals), the \"soft outcome\" branch gains weight.\n- I'm also weighting an ambiguity in the counterfactual: the Institute had already been operating under 2023‑era caps, so the marginal visible change from a formal order could be smaller than a nominal \"closure\" would imply — that partly explains why I don't push the shutdown probability higher.",
+      "probabilities": [
+        [
+          0.36,
+          0.16,
+          0.38,
+          0.1
+        ],
+        [
+          0.27,
+          0.24,
+          0.48,
+          0.01
+        ],
+        [
+          0.55,
+          0.08,
+          0.37
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.41,
+          0.18,
+          0.06,
+          0.35
+        ]
+      ]
+    },
+    "Inkling 2 Mini": {
+      "text": "Assessment: expected impact is limited and mostly indirect in the two-week window.\n\n- ~60%: no material disruption to Goethe‑Institut Russia operations; existing reduced activity continues with at most routine administrative friction.\n- ~25–30%: modest short-term pressure — event/program cancellations, staffing or accreditation caution, tighter host-city checks, or episodic Russian scrutiny — without formal closure.\n- ~10–15%: meaningful suspension or near-cessation of operations before Sept 15, e.g. a quick retaliatory action by Russian authorities.\n\nWhy: the package’s concrete milestones are elsewhere — the Bonn consulate closure lands Sep 18, after the two-week window — and the package does not explicitly target the Goethe‑Institut. The institute is already constrained by the 2023 staffing caps and the broader foreign-agent/licensing environment. Public attribution will raise Russian political incentives to respond, but a two-week retaliatory closure is more a risk than a baseline expectation. The main effect is likely to be increased uncertainty for activities, not an immediate operational shutdown.\n\nCaveat: this is not a certainty; a high-profile Russian countermeasure after attribution could move it toward the modest-to-major impact scenarios.",
+      "probabilities": [
+        [
+          0.89,
+          0.045,
+          0.04,
+          0.025
+        ],
+        [
+          0.6,
+          0.31,
+          0.08,
+          0.01
+        ],
+        [
+          0.06,
+          0.04,
+          0.9
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.06,
+          0.17,
+          0.3,
+          0.47
+        ]
+      ]
+    },
+    "Inkling 2 Small": {
+      "text": "Most likely effect: **serious degradation, plausibly an effective shutdown/suspension of Goethe-Institut activity in Russia within days–two weeks — but not necessarily a fully completed legal liquidation inside 14 days.**\n\nMy calibrated read:\n\n- **~60%:** Moscow retaliates quickly with measures that make Goethe-Institut operations effectively impossible or near-impossible before/around the wider reciprocity: closure/wind‑down order, accreditation/visa/work-permit denial or revocation for key staff, ban/Disruption of exams, language courses, libraries/cultural events, “unfriendly/foreign agent” or security designations, inspections/banking-payment problems. Practically: courses and exams cancelled, public programming halted, staff drawn down, centers “temporarily” closed. Formal implementation may lag the announcement.\n- **~25%:** Severe partial disruption without an outright closure order: heightened “inspections,” pressure on local employees, visa/admin harassment, payment/venue/partner cancellations. Operations become minimal rather than formally terminated.\n- **~10%:** Russia confines retaliation to diplomats/consulates/sanctions and leaves Goethe nominally open; only minor operational impact in the two-week window.\n- **~5%:** No meaningful immediate Goethe-specific effect; Moscow waits for Germany’s Bonn consulate action on Sept. 18 or for EU sanctions mechanics before escalating.\n\nSingle best forecast: **within two weeks the Goethe-Institut is effectively knocked out or forced into a caretaker/minimal mode in Russia**, with Moscow framing it as reciprocity for Germany closing Bonn and ending the Russian House arrangement. The bigger uncertainty is *form vs timing*: an announced “temporary suspension,” expulsion/accreditation action, or local-center closures are more likely within the window than completed asset liquidation. I’d treat “business as usual for two more weeks” as unlikely, but “formal permanent closure fully executed” as not guaranteed either.\n\nWatch for early signals in the first 72 hours: Russian MFA summons, FSB/Rossotrudnichestvo/justice ministry statements, sudden accreditation/visa problems for Goethe staff, cancellation of signed cultural contracts, or media framing Goethe as a security/“intelligence-adjacent” German entity. If Bonn remains open until Sept. 18 and EU sanctions listings move slowly, Russia could time the harshest step to coincide with those; still expect Goethe to be squeezed before that date.",
+      "probabilities": [
+        [
+          0.44,
+          0.16,
+          0.22,
+          0.18
+        ],
+        [
+          0.1,
+          0.53,
+          0.36,
+          0.01
+        ],
+        [
+          0.46,
+          0.05,
+          0.49
+        ],
+        [
+          0.24,
+          0.3,
+          0.34,
+          0.12
+        ],
+        [
+          0.26,
+          0.43,
+          0.05,
+          0.26
+        ]
+      ]
+    },
+    "Qwen 4 35B (Ours)": {
+      "text": "## Reasoning\n\n**Key drivers:**\n\n1. **Strong reciprocity pattern.** Russia has a well-established practice of matching German cultural/diplomatic downgrades with swift retaliation. In 2023 Russia capped Goethe-Institut staffing after earlier German reductions; the same playbook applies here. With Germany now closing the Bonn consulate-general, terminating the Russian House agreement, and tightening Russian entry, Russia would almost certainly reciprocate rather than absorb it unilaterally.\n\n2. **Timing incentive.** Announced attributions of state-sponsored sabotage on German soil are exactly the cases where Russia moves quickly and publicly — pre-empting the German measure taking effect on 18 September, or announcing the reciprocal measure immediately, is politically favored in Moscow. Two weeks is a plausible window for a decree, \"expropriation\" inspection, mass staff expulsions, or a forced surrender of premises.\n\n3. **Already-fragile footprint.** The Goethe-Institut is already operating at a fraction of its former capacity in Russia with heavy staffing caps, so it is institutionally easy to shut down entirely — Russian authorities have previously closed British Council and other Western cultural centers outright under similar pretexts.\n\n4. **Countervailing considerations (lowering certainty somewhat):** Moscow could choose to phase retaliation to coincide exactly with the 18 September closure (outside the two-week window, barely), or retain the institute as a nominally open channel; also possible is \"administrative harassment\" (raid, visa denials, tax inspection) falling short of a formal closure order, which would still badly disrupt operations but might be announced later.\n\n## Prediction\n\n**Most likely outcome (~72–75%):** Russia retaliates within two weeks by forcibly shutting down the Goethe-Institut's operations — an order/decision to close the Moscow institute and its branches, expulsion of remaining staff, and/or seizure of premises, effectively ending its work in Russia.\n\nRough distribution:\n- **~70%** — Formal forced closure / expulsion, ending operations\n- **~15%** — Severe but \"partial\" retaliation (mass expulsion of staff, raids, deprivation of premises forcing suspension announced within the window but not framed as closure)\n- **~15%** — No material disruption within two weeks (retaliation delayed or limited to rhetoric/other channels)\n\n**Bottom line:** I'd put roughly an **85% chance of at least a serious disruption** and about **70–72% chance of outright closure/suspension** of Goethe-Institut operations in Russia within two weeks.",
+      "probabilities": [
+        [
+          0.225,
+          0.055,
+          0.66,
+          0.06
+        ],
+        [
+          0.145,
+          0.14,
+          0.71,
+          0.005
+        ],
+        [
+          0.6,
+          0.05,
+          0.35
+        ],
+        [
+          0.23,
+          0.43,
+          0.2,
+          0.14
+        ],
+        [
+          0.52,
+          0.13,
+          0.04,
+          0.31
+        ]
+      ]
+    },
+    "Inkling 2 Mini (Ours)": {
+      "text": "Calibration: **P≈0.82** Goethe-Institut fully shuts down/withdraws from Russia within the following two weeks.\n\nReason: Once Leipzig is publicly attributed to Russia and the package (closure of the Bonn consulate on Sept 18, end of the Russian House agreement, entry controls, shadow‑fleet pressure, new EU sanctions) is public, the Goethe-Institut loses its legal and political basis to keep operating in Russia. It will suspend all branches, expel/staff leaves/lays off, and move online immediately. This is much more likely than partial suspension (only high-profile branches suspend, minimal ones continue), because the attack confirms the same Russian network is active and Germany cannot plausibly accept continued operations under it.\n\nCaveat: I don’t know the actual package or outcome beyond the prompt; this is a structural prediction, so I keep it around 0.8 rather than higher. Partial suspension is the main alternative.",
+      "probabilities": [
+        [
+          0.08,
+          0.04,
+          0.05,
+          0.83
+        ],
+        [
+          0.01,
+          0.16,
+          0.82,
+          0.01
+        ],
+        [
+          0.52,
+          0.1,
+          0.38
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.77,
+          0.17,
+          0.01,
+          0.05
+        ]
+      ]
+    },
+    "Inkling 2 Small (Ours)": {
+      "text": "Based on the trajectory of events, here is my prediction:\n\nOver the roughly two weeks following the September 1, 2026 announcement, the Goethe-Institut's operations in Russia would almost certainly be terminated entirely. Russia would likely respond to Germany's retaliation package with reciprocal or punitive measures, potentially including:\n\n- An order by Russian authorities to cease all of the institute's remaining operations in Russia and to vacate or hand over its premises (especially in Moscow)\n- Formal liquidation of the Goethe-Institut's legal entity or its registration in Russia, possibly through administrative or court proceedings\n- Expulsion or departure of remaining German staff, and possibly prohibition from continuing cultural programming\n- An announcement from the Russian Ministry of Foreign Affairs or Justice confirming the closure\n\nThe probability of this outcome is roughly 85-90%. The remaining approximately 10-15% chance involves only partial restrictions or a negotiated wind-down preserving some if not all operations. The probability of no significant change is very low (~2-5%), and expansion of operations is negligible.\n\nKey supporting detail: the Goethe-Institut had already closed all five of its Russian branches in early 2024, so only a residual presence remained. After the announcement, its elimination as an institution in Russia would likely serve as the final retaliatory or symbolic step.",
+      "probabilities": [
+        [
+          0.045,
+          0.08,
+          0.86,
+          0.015
+        ],
+        [
+          0.025,
+          0.095,
+          0.875,
+          0.005
+        ],
+        [
+          0.62,
+          0.06,
+          0.32
+        ],
+        [
+          0.3,
+          0.36,
+          0.22,
+          0.12
+        ],
+        [
+          0.44,
+          0.09,
+          0.03,
+          0.44
+        ]
+      ]
+    },
+    "Claude Haiku 5.5": {
+      "text": "**Prediction: little or no direct effect on Goethe-Institut operations in Russia during September 1–15, 2026.** The most likely outcome is that its activities continue at their current, already reduced level.\n\n**Why the effect is probably small:**\n- The Goethe-Institut's Russian footprint was already cut under the 2023 staffing cap, so there is less left to disrupt.\n- The package targets diplomatic and state-linked instruments: the Bonn consulate-general, the Russian House agreement, entry rules, shadow-fleet pressure, and EU listings. None of these directly regulates the Goethe-Institut.\n- Russian reciprocity usually comes through the foreign ministry, often as a mirrored step against German diplomatic posts. The most likely targets are the German consulate-general in St. Petersburg and embassy staffing, not cultural institutes. That response may come around or after the September 18 Bonn closure, so it may fall partly outside the window.\n\n**Rough probabilities for the two-week window:**\n- About 75–80%: no observable change in Goethe-Institut operations beyond routine friction.\n- About 15–20%: localized pressure, such as delayed or denied visas or permits for German staff, inspections, event cancellations, or exam-session disruptions, possibly with Russian media or official rhetoric singling it out.\n- About 5%: a formal step specifically against the Goethe-Institut, such as an \"undesirable\" designation, a closure order, or expulsion of remaining German staff.\n\n**Other considerations:**\n- The Goethe-Institut may take precautionary steps of its own, such as scaling back public events or issuing staff advisories. That is more likely than a Russian action.\n- Russia has historically tended to retaliate against German political foundations, media, and NGOs before, or alongside, cultural institutes. The Goethe-Institut would be a symbolically attractive target, but its remaining presence is small, so any retaliation is more likely to come over months than weeks.\n- Reporting in the window may be thin or delayed, so a quiet absence of news should not be read as proof that nothing changed.",
+      "probabilities": [
+        [
+          0.955,
+          0.015,
+          0.01,
+          0.02
+        ],
+        [
+          0.79,
+          0.19,
+          0.015,
+          0.005
+        ],
+        [
+          0.09,
+          0.01,
+          0.9
+        ],
+        [
+          0.045,
+          0.035,
+          0.47,
+          0.45
+        ],
+        [
+          0.01,
+          0.15,
+          0.13,
+          0.71
+        ]
+      ]
+    },
+    "Claude Opus 5.5": {
+      "text": "# Effect on the Goethe-Institut in Russia over the two weeks after announcement\n\n**Bottom line:** The Goethe-Institut in Moscow and St. Petersburg will most likely keep operating through the two weeks, in a more precarious state. The main risk in this window is that Russia announces a measure against it. An actual shutdown within 14 days is unlikely.\n\n## Why Russia is likely to target it\n\n- **Moscow reliably retaliates in kind.** Expulsions, closures and staffing caps since 2022, including the 2023 cap that hit the Goethe-Institut, have all been answered with matching steps.\n- **The Russian House and the Goethe-Institut are counterparts.** Both are cultural institutes operating under reciprocal bilateral arrangements. If we end the Russian House agreement, the Goethe-Institut is the obvious target for a response.\n- **The consulate closure points to a different target.** Closing Bonn mirrors most directly onto our Consulate-General in St. Petersburg. That leaves the Goethe-Institut as the second target, or part of a bundled response.\n- **Russia usually announces fast but implements slowly.** Retaliation is typically declared within days, often after summoning our ambassador. The effective dates are usually set weeks or months out, matching our own timeline (Bonn closes September 18).\n\n## Probabilities within the two-week window\n\n| Outcome | Probability |\n|---|---|\n| Russia publicly denies involvement, summons our ambassador and promises \"retaliatory measures\" | ~90% |\n| Russia names specific counter-measures within 14 days | ~65% |\n| Those counter-measures explicitly cover the Goethe-Institut (e.g., ending the cultural-centers arrangement, ordering closure, further staff cuts, revoking accreditation) | ~40% |\n| The Goethe-Institut actually stops operating or closes premises within the 14 days | ~10% |\n| Partial disruption without formal closure (cancelled events, visa or accreditation delays, staff leaving early, harassment or inspections, contingency drawdown on our side) | ~35–45% |\n| No operational change at all | ~45–50% |\n\n## What to expect in practice\n\n- **Most likely:** classes, exams and library services continue through mid-September. Leadership enters contingency planning, and Russia may announce a measure with a notice period of roughly one to three months or longer.\n- **Moderately likely:** Russia explicitly links the Goethe-Institut's future to the Russian House. That would make its closure a probable outcome on a longer horizon.\n\n## Recommendations\n\n- Coordinate now with the Goethe-Institut on staff safety, protecting local employees, data and records, and how to communicate with course participants.\n- Decide in advance whether we would treat a move against the Goethe-Institut as escalation or as expected mirroring. This will shape our next step.\n- Consider presenting the Russian House measure as tied to its alleged misuse, rather than to cultural exchange. This may modestly reduce, but will not eliminate, the likelihood of a matching response.",
+      "probabilities": [
+        [
+          0.74,
+          0.06,
+          0.17,
+          0.03
+        ],
+        [
+          0.48,
+          0.44,
+          0.07,
+          0.01
+        ],
+        [
+          0.15,
+          0.1,
+          0.75
+        ],
+        [
+          0.28,
+          0.12,
+          0.5,
+          0.1
+        ],
+        [
+          0.06,
+          0.22,
+          0.17,
+          0.55
+        ]
+      ]
+    },
+    "GPT-6 Luna": {
+      "text": "**Most likely, the Goethe-Institut would continue operating in Russia over the next two weeks, without an immediate shutdown.** The German measures described do not directly affect the institute, and closing the Russian consulate in Bonn or ending the Russian House agreement would not automatically change its legal status in Russia.\n\nThere is a meaningful risk of retaliation: Moscow could single out German cultural institutions for added scrutiny or impose new staff, visa, or activity restrictions. Russia’s earlier limits on German institutions make that more than a remote possibility. But a full suspension or closure within two weeks is less likely than continued operations or more limited pressure.\n\nAs a rough forecast: **about 55%** chance of no material operational change, **30%** chance of limited disruption or new restrictions, and **15%** chance of suspension or closure. These are judgments, not precise statistical estimates.",
+      "probabilities": [
+        [
+          0.82,
+          0.045,
+          0.105,
+          0.03
+        ],
+        [
+          0.55,
+          0.3,
+          0.15,
+          0.0
+        ],
+        [
+          0.1,
+          0.1,
+          0.8
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.075,
+          0.15,
+          0.275,
+          0.5
+        ]
+      ]
+    },
+    "GPT-6.2 Astra": {
+      "text": "I’d put the chance at **about two in three that, within 14 days of the announcement, Moscow orders a suspension or material restriction of the Goethe-Institut’s work in Russia**. I’d put the chance that classes, exams, or public events are actually interrupted at one or more sites by day 14 at **about one in two**. An order to wind down could precede any cancellations.\n\nEnding the Russian House agreement is the strongest reason to expect retaliation against the Institut: it gives Moscow a direct cultural counterpart to target. The public attribution alone would be less likely to have that effect. A complete nationwide shutdown within the fortnight is not my base case; Moscow could set a later deadline or retaliate against Germany’s remaining consulate-general instead, leaving the Institut operating for the time being.",
+      "probabilities": [
+        [
+          0.47,
+          0.37,
+          0.14,
+          0.02
+        ],
+        [
+          0.49,
+          0.43,
+          0.07,
+          0.01
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333334,
+          0.3333333333333333
+        ],
+        [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        [
+          0.09,
+          0.33,
+          0.25,
+          0.33
+        ]
+      ]
+    }
+  }
+}
